@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "无法保存你的进度"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "每日奖励第%d天：+%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "此桌面不允许 Pulse 静音通知"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "获得：%s！"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "宝珠"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "经典"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "宝珠"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "火花"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "刀锋"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "棱镜"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "宝石"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "光环"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "黄金宝珠"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "戴森球"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "青色"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "洋红"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "薄荷"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "紫罗兰"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "琥珀"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "日落"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "冰"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "虚空"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "黄昏"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "余烬"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "海洋"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "极光"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "玫瑰"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "太阳"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "无"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "彗星"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "丝带"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "霓虹"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "星尘"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "烈焰"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "彩虹"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "装扮"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "指针"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "主题"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "背景"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "拖尾"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "连续7天签到或刷新纪录可获得胶囊"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "宝珠不足"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "拥有 %d ◇，购买后剩 %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "购买 %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "取消"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "使用中"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "使用"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "达到阶段%d解锁"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "圆形"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "六边形"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "五边形"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "正方形"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "三角形"
+
+#: src/game.rs
+msgid "Game"
+msgstr "游戏"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "护盾"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "最佳 %d — 新纪录！"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "最佳 %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "完美! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "新形状: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "阶段%d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "没关系，继续吧"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "直接穿过了"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "就差一点! %.2f秒"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "差了 %.2f秒"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ 本局"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "阶段%d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "按 T 键或空格键即可游玩"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "再来一次"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "分享"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "菜单"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "在 Android 上玩"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "一次点击。完美时机。"
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "开始"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "排行榜"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "首选项"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "关于 Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "主菜单"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "名字"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "可选——显示在分享卡片上"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "声音"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "专注模式"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "游戏时静音通知"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "舒缓模式"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "没有游戏结束——节奏舒缓，轻松练习"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "点击"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "返回"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "全屏"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "退出"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "一次点击。完美时机。"
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "参加"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "选择你的唯一@id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "总榜"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "本周"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "重试"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "无法连接排行榜"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "暂无分数"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "删除我的@id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "该@id已被占用"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "你"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "你的分数将从排行榜中删除"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "删除"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "我在 Pulse 得了 %d 分！我的纪录是 %d。你能超过吗？"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "无法创建图片"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "复制图片"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "已复制!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "保存图片…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "图片已保存"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "无法保存图片"

@@ -1,0 +1,452 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: el\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Δεν ήταν δυνατή η αποθήκευση της προόδου σου"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Ημερήσιο μπόνους, μέρα %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr ""
+"Αυτή η επιφάνεια εργασίας δεν επιτρέπει στο Pulse να κάνει σίγαση των "
+"ειδοποιήσεων"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Πήρες: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Σφαίρες"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Κλασικό"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Σφαίρα"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Σπίθα"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Λεπίδα"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Πρίσμα"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Πετράδι"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Φωτοστέφανο"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Χρυσή σφαίρα"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Σφαίρα Ντάισον"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Κυανό"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Ματζέντα"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Μέντα"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Βιολετί"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Κεχριμπάρι"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Δύση"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Πάγος"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Κενό"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Λυκόφως"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Θράκα"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Ωκεανός"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Σέλας"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Ρόδο"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Ηλιακό"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Κανένα"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Κομήτης"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Κορδέλα"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Νέον"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Αστερόσκονη"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Φλόγα"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Ουράνιο τόξο"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Προσαρμογή"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Δείκτες"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Θέματα"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Φόντα"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Ίχνη"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Κάψουλες με σερί 7 ημερών και νέα ρεκόρ"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Δεν έχεις αρκετές σφαίρες"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Έχεις %d ◇, θα σου μείνουν %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Αγορά %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Σε χρήση"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Χρήση"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Φτάσε τη φάση %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "ΚΥΚΛΟΣ"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ΕΞΑΓΩΝΟ"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "ΠΕΝΤΑΓΩΝΟ"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "ΤΕΤΡΑΓΩΝΟ"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "ΤΡΙΓΩΝΟ"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Παιχνίδι"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "ΑΣΠΙΔΑ"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "ΡΕΚΟΡ %d — ΝΕΟ!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "ΡΕΚΟΡ %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "ΤΕΛΕΙΟ! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "ΝΕΟ ΣΧΗΜΑ: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "ΦΑΣΗ %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Όλα καλά, συνέχισε"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "ΠΕΡΑΣΕ ΙΣΙΑ"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "ΠΑΡΑ ΛΙΓΟ! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "ΑΣΤΟΧΙΑ %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ αυτή τη γύρα"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "ΦΑΣΗ %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Πάτησε T ή διάστημα για να παίξεις"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Ξανά"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Κοινοποίηση"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Μενού"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Παίξε στο Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ΕΝΑ ΑΓΓΙΓΜΑ. ΤΕΛΕΙΟΣ ΧΡΟΝΙΣΜΟΣ."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "ΠΑΙΞΕ"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Κατάταξη"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Προτιμήσεις"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Συντομεύσεις πληκτρολογίου"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Σχετικά με το Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Κύριο μενού"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Όνομα"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Προαιρετικό — φαίνεται στην κάρτα κοινοποίησης"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Ήχος"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Λειτουργία εστίασης"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Σιγεί τις ειδοποιήσεις όσο παίζεις"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Ήρεμη λειτουργία"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Χωρίς game over — ήρεμος ρυθμός για εξάσκηση"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Άγγιγμα"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Πίσω"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Πλήρης οθόνη"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Έξοδος"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Ένα άγγιγμα. Τέλειος χρονισμός."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Συμμετοχή"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Διάλεξε μοναδικό @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Συνολικά"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Εβδομάδα"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Δοκίμασε ξανά"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Χωρίς σύνδεση με την κατάταξη"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Καμία βαθμολογία ακόμα"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Διαγραφή του @id μου"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Αυτό το @id είναι πιασμένο"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Εσύ"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Οι βαθμολογίες σου θα διαγραφούν από την κατάταξη"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Έκανα %d στο Pulse! Το ρεκόρ μου είναι %d. Μπορείς να το ξεπεράσεις;"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Δεν ήταν δυνατή η δημιουργία της εικόνας"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Αντιγραφή εικόνας"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Αντιγράφηκε!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Αποθήκευση εικόνας…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Η εικόνα αποθηκεύτηκε"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Δεν ήταν δυνατή η αποθήκευση της εικόνας"

@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: da\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Dine fremskridt kunne ikke gemmes"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Daglig bonus dag %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Dette skrivebord lader ikke Pulse slå notifikationer fra"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Du fik: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Orbs"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassisk"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Orb"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Gnist"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Klinge"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisme"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Ædelsten"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Guld-orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonsfære"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cyan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Mynte"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violet"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Rav"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Solnedgang"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Is"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Tomhed"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Skumring"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Glød"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Hav"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Nordlys"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Rose"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solar"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Ingen"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Bånd"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Stjernestøv"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Flamme"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Regnbue"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Tilpas"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Visere"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Temaer"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Baggrunde"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Spor"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapsler fås for 7 dage i træk og nye rekorder"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Ikke nok orbs"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Du har %d ◇, du har %d ◇ tilbage"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Køb %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Annuller"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Aktiv"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Brug"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Nå fase %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "CIRKEL"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "SEKSKANT"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "FEMKANT"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "KVADRAT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "TREKANT"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Spil"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "SKJOLD"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — NYT!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "PERFEKT! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NY FORM: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FASE %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Helt fint, fortsæt"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "LIGE IGENNEM"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "TÆT PÅ! %.2fs FRA"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "RAMTE FORBI %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ denne runde"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FASE %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Tryk på T eller mellemrum for at spille"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Igen"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Del"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menu"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Spil på Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ET TRYK. PERFEKT TIMING."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "SPIL"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Rangliste"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Indstillinger"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Tastaturgenveje"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Om Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Hovedmenu"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Navn"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Valgfrit — vises på dit delekort"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Lyd"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Fokustilstand"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Slår notifikationer fra mens du spiller"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Rolig tilstand"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Intet game over — roligt tempo til afslappet træning"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tryk"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Tilbage"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Fuldskærm"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Afslut"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Et tryk. Perfekt timing."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Deltag"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Vælg dit unikke @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Samlet"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Uge"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Prøv igen"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Ingen forbindelse til listen"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Ingen point endnu"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Slet mit @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Det @id er optaget"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Dig"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Dine point slettes fra ranglisten"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Slet"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Jeg fik %d i Pulse! Min rekord er %d. Kan du slå den?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Billedet kunne ikke oprettes"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopiér billede"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopieret!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Gem billede…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Billedet er gemt"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Billedet kunne ikke gemmes"

@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: nl\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Je voortgang kon niet worden opgeslagen"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Dagbonus dag %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Op dit bureaublad kan Pulse geen meldingen dempen"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Je kreeg: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Orbs"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassiek"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Orb"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Vonk"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Kling"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Edelsteen"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Gouden orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonsfeer"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cyaan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Munt"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violet"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Amber"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Avondrood"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Ijs"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Leegte"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Schemering"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Gloed"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Oceaan"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Aurora"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Roos"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solar"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Geen"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komeet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Lint"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Sterrenstof"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Vlam"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Regenboog"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Aanpassen"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Wijzers"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Thema's"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Achtergronden"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Sporen"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Capsules krijg je voor 7 dagen op rij en nieuwe records"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Niet genoeg orbs"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Je hebt %d ◇, je houdt er %d ◇ over"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Koop %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "In gebruik"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Gebruik"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Bereik fase %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "CIRKEL"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ZESHOEK"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "VIJFHOEK"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "VIERKANT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "DRIEHOEK"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Spel"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "SCHILD"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "BESTE %d — NIEUW!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "BESTE %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "PERFECT! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NIEUWE VORM: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FASE %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Geen zorgen, ga door"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "ER DWARS DOORHEEN"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "BIJNA! %.2fs MIS"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "GEMIST MET %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ deze ronde"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FASE %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Druk op T of de spatiebalk om te spelen"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Opnieuw"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Delen"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menu"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Spelen op Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ÉÉN TIK. PERFECTE TIMING."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "SPELEN"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Ranglijst"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Sneltoetsen"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Over Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Hoofdmenu"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Naam"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Optioneel — staat op je deelkaart"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Geluid"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Focusmodus"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Dempt meldingen tijdens het spelen"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Rustige modus"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Geen game-over — rustig tempo om ontspannen te oefenen"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tikken"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Terug"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Volledig scherm"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Afsluiten"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Één tik. Perfecte timing."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Meedoen"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Kies je unieke @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Totaal"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Week"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Opnieuw proberen"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Ranglijst onbereikbaar"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Nog geen scores"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Mijn @id verwijderen"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Die @id is bezet"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Jij"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Je scores worden uit de ranglijst gewist"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Ik scoorde %d in Pulse! Mijn record is %d. Kun jij het verslaan?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "De afbeelding kon niet worden gemaakt"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Afbeelding kopiëren"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Gekopieerd!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Afbeelding opslaan…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Afbeelding opgeslagen"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "De afbeelding kon niet worden opgeslagen"

@@ -1,0 +1,451 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: he\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n==2 ? 1 : n>10 && n%10==0 ? "
+"2 : 3);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "לא ניתן לשמור את ההתקדמות שלך"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "בונוס יומי, יום %d: ‎+%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "שולחן העבודה הזה לא מאפשר ל־Pulse להשתיק התראות"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "קיבלת: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "כדורים"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "קלאסי"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "כדור"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "ניצוץ"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "להב"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "מנסרה"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "אבן חן"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "הילה"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "כדור זהב"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "כדור דייסון"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "טורקיז"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "מג'נטה"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "מנטה"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "סגול"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "ענבר"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "שקיעה"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "קרח"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "ריק"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "דמדומים"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "גחלת"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "אוקיינוס"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "זוהר"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "ורד"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "שמש"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "ללא"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "שביט"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "סרט"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "ניאון"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "אבק כוכבים"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "להבה"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "קשת"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "התאמה אישית"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "מחוגים"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "ערכות"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "רקעים"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "שובלים"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "קפסולות מגיעות עם רצף של 7 ימים ושיאים חדשים"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "אין מספיק כדורים"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "יש לך %d ◇, יישארו %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "קנה %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "בשימוש"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "השתמש"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "הגע לשלב %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "עיגול"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "משושה"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "מחומש"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "ריבוע"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "משולש"
+
+#: src/game.rs
+msgid "Game"
+msgstr "משחק"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "מגן"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "שיא %d — חדש!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "שיא %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "מושלם! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "צורה חדשה: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "שלב %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "הכל בסדר, המשך"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "עבר ישר דרך"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "כמעט! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "פספסת ב-%.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "‏+%d ◇ בסבב הזה"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "שלב %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "יש להקיש T או רווח כדי לשחק"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "שוב"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "שתף"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "תפריט"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "לשחק ב־Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "נגיעה אחת. תזמון מושלם."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "שחק"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "דירוג"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "העדפות"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "קיצורי מקלדת"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "על Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "תפריט ראשי"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "שם"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "לא חובה — מופיע בכרטיס השיתוף"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "קול"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "מצב ריכוז"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "משתיק התראות בזמן המשחק"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "מצב רגוע"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "בלי גיים אובר — קצב רגוע לאימון נינוח"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "הקשה"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "חזרה"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "מסך מלא"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "יציאה"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "נגיעה אחת. תזמון מושלם."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "הצטרפות"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "בחר @id ייחודי"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "כללי"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "שבוע"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "לנסות שוב"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "אין חיבור לדירוג"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "אין עדיין ניקוד"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "מחק את ה-@id שלי"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "ה-@id הזה תפוס"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "אתה"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "הניקוד שלך יימחק מהדירוג"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "מחיקה"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "‏עשיתי %d ב-Pulse! השיא שלי הוא %d. תוכל לנצח?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "לא ניתן ליצור את התמונה"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "העתקת תמונה"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "הועתק!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "שמירת תמונה…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "התמונה נשמרה"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "לא ניתן לשמור את התמונה"

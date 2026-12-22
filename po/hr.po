@@ -1,0 +1,451 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: hr\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Napredak nije moguće spremiti"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Dnevni bonus, dan %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Ova radna površina ne dopušta Pulseu da utiša obavijesti"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Dobio si: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Sfere"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klasik"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Sfera"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Iskra"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Oštrica"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prizma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Dragulj"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Aureola"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Zlatni orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonova sfera"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cijan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Menta"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Ljubičasta"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Jantar"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Zalazak"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Led"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Praznina"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Sumrak"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Žar"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Ocean"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Aurora"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Ruža"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solarni"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Ništa"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Vrpca"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Zvjezdana prašina"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Plamen"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Duga"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Prilagodi"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Kazaljke"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Teme"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Pozadine"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Tragovi"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapsule stižu za 7 dana zaredom i nove rekorde"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Nedovoljno sfera"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Imaš %d ◇, ostat će ti %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Kupi %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Odustani"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "U upotrebi"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Koristi"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Dosegni fazu %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "KRUG"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ŠESTEROKUT"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "PETEROKUT"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "KVADRAT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "TROKUT"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Igra"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "ŠTIT"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — NOVO!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "SAVRŠENO! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NOVI OBLIK: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FAZA %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "U redu je, nastavi"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "PROŠLO RAVNO KROZ"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "SKORO! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "PROMAŠAJ ZA %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ ova runda"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FAZA %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Pritisni T ili razmaknicu za igru"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Ponovno"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Podijeli"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Izbornik"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Igraj na Androidu"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "JEDAN DODIR. SAVRŠEN TAJMING."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "IGRAJ"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Ljestvica"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Postavke"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Tipkovni prečaci"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "O igri Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Glavni izbornik"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Ime"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Neobavezno — prikazuje se na kartici za dijeljenje"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Zvuk"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Način fokusa"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Utišava obavijesti tijekom igre"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Mirni način"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Bez kraja igre — miran ritam za opuštenu vježbu"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Dodir"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Natrag"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Cijeli zaslon"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Izađi"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Jedan dodir. Savršen tajming."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Pridruži se"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Odaberi jedinstveni @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Ukupno"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Tjedan"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Pokušaj ponovno"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Ljestvica nedostupna"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Još nema rezultata"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Izbriši moj @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Taj @id je zauzet"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Ti"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Tvoji rezultati bit će izbrisani s ljestvice"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Izbriši"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Postigao sam %d u Pulse! Moj rekord je %d. Možeš li ga srušiti?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Sliku nije moguće stvoriti"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopiraj sliku"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopirano!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Spremi sliku…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Slika je spremljena"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Sliku nije moguće spremiti"

@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: ja\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "進行状況を保存できませんでした"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "デイリーボーナス%d日目: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "このデスクトップではPulseから通知をオフにできません"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "%s を獲得！"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "オーブ"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "クラシック"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "オーブ"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "スパーク"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "ブレード"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "プリズム"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "ジェム"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "ハロー"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "ゴールドオーブ"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "ダイソン球"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "シアン"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "マゼンタ"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "ミント"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "バイオレット"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "アンバー"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "サンセット"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "アイス"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "虚空"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "夕暮れ"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "残り火"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "オーシャン"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "オーロラ"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "ローズ"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "ソーラー"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "なし"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "彗星"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "リボン"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "ネオン"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "スターダスト"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "ブレイズ"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "レインボー"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "カスタマイズ"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "ポインター"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "テーマ"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "背景"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "トレイル"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "カプセルは7日連続ボーナスと新記録でもらえる"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "オーブが足りない"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "所持 %d ◇ → 残り %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "購入 %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "装備中"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "装備"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "フェーズ%dで解放"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "円"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "六角形"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "五角形"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "四角形"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "三角形"
+
+#: src/game.rs
+msgid "Game"
+msgstr "ゲーム"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "シールド"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "ベスト %d — 新記録!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "ベスト %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "パーフェクト! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "新しい形: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "フェーズ%d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "だいじょうぶ、つづけよう"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "通り抜けた"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "おしい! %.2f秒"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "%.2f秒 ずれた"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ 今回"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "フェーズ%d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Tキーかスペースキーでプレイ"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "もう一度"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "シェア"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "メニュー"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Androidで遊ぶ"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ワンタップ。完璧なタイミング。"
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "プレイ"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "ランキング"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "設定"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "キーボードショートカット"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Pulseについて"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "名前"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "任意 — シェアカードに表示されます"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "サウンド"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "フォーカスモード"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "プレイ中は通知をオフにします"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "おだやかモード"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "ゲームオーバーなし — 落ち着いたリズムで練習できます"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "タップ"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "戻る"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "全画面表示"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "終了"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "ワンタップ。完璧なタイミング。"
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "参加する"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "ユニークな@idを選ぼう"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "総合"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "週間"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "再試行"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "ランキングに接続できません"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "まだスコアがありません"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "自分の@idを削除"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "その@idは使用中"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "あなた"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "スコアがランキングから削除されます"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "削除"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Pulseで%d点! 自己ベストは%d。超えられる?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "画像を作成できませんでした"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "画像をコピー"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "コピーしました!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "画像を保存…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "画像を保存しました"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "画像を保存できませんでした"

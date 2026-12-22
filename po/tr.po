@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: tr\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "İlerlemen kaydedilemedi"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Günlük bonus %d. gün: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Bu masaüstü Pulse'ın bildirimleri susturmasına izin vermiyor"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Kazandın: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Küreler"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klasik"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Küre"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Kıvılcım"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Bıçak"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prizma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Mücevher"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Hale"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Altın küre"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dyson küresi"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Camgöbeği"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Macenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Nane"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Menekşe"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Kehribar"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Gün batımı"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Buz"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Boşluk"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Alacakaranlık"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Kor"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Okyanus"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Aurora"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Gül"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Güneş"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Yok"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Kurdele"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Yıldız tozu"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Alev"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Gökkuşağı"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Özelleştir"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "İbreler"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Temalar"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Arka planlar"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "İzler"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapsüller 7 günlük seri ve yeni rekorlarla kazanılır"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Yetersiz küre"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "%d ◇ var, %d ◇ kalacak"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Satın al %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "İptal"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Kullanımda"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Kullan"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Aşama %d'ye ulaş"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "DAİRE"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ALTIGEN"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "BEŞGEN"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "KARE"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "ÜÇGEN"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Oyun"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "KALKAN"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKOR %d — YENİ!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKOR %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "MÜKEMMEL! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "YENİ ŞEKİL: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "AŞAMA %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Sorun yok, devam et"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "DOĞRUDAN GEÇTİ"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "AZ KALDI! %.2fs FARK"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "%.2fs KAÇIRDIN"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ bu turda"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "AŞAMA %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Oynamak için T veya boşluk tuşuna bas"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Yeniden"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Paylaş"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menü"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Android'de oyna"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "TEK DOKUNUŞ. KUSURSUZ ZAMANLAMA."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "OYNA"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Sıralama"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Klavye kısayolları"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Pulse hakkında"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Ana menü"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "İsim"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "İsteğe bağlı — paylaşım kartında görünür"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Ses"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Odak modu"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Oyun sırasında bildirimleri susturur"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Sakin mod"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Oyun sonu yok — sakin tempoda baskısız pratik"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Dokun"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Geri"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Çık"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Tek dokunuş. Kusursuz zamanlama."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Katıl"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Benzersiz @id'ni seç"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Genel"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Hafta"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Yeniden dene"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Sıralamaya ulaşılamıyor"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Henüz puan yok"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "@id'mi sil"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Bu @id alınmış"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Sen"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Puanların sıralamadan silinecek"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Sil"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Pulse'da %d yaptım! Rekorum %d. Geçebilir misin?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Görüntü oluşturulamadı"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Görüntüyü kopyala"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopyalandı!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Görüntüyü kaydet…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Görüntü kaydedildi"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Görüntü kaydedilemedi"

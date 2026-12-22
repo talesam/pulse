@@ -1,0 +1,5 @@
+/target
+/.agent
+/pkgbuild/*
+!/pkgbuild/PKGBUILD
+*.mo

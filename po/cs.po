@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: cs\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Postup se nepodařilo uložit"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Denní bonus, den %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Toto prostředí nedovoluje hře Pulse ztišit oznámení"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Získáno: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Orby"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klasika"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Orb"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Jiskra"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Čepel"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Hranol"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Drahokam"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Zlatý orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonova sféra"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Azurová"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Purpurová"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Máta"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Fialová"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Jantar"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Červánky"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Led"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Prázdnota"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Soumrak"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Žár"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Oceán"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Záře"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Růže"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solární"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Žádná"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Kometa"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Stuha"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Hvězdný prach"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Plamen"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Duha"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Přizpůsobit"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Ukazatele"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Motivy"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Pozadí"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Stopy"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapsle získáš za 7 dní v řadě a nové rekordy"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Málo orbů"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Máš %d ◇, zůstane ti %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Koupit %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Aktivní"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Použít"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Dosáhni fáze %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "KRUH"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ŠESTIÚHELNÍK"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "PĚTIÚHELNÍK"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "ČTVEREC"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "TROJÚHELNÍK"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Hra"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "ŠTÍT"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — NOVÝ!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "PERFEKTNÍ! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NOVÝ TVAR: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FÁZE %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "V pořádku, pokračuj"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "PROLETĚLO SKRZ"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "TĚSNĚ! O %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "MIMO O %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ toto kolo"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FÁZE %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Hraj klávesou T nebo mezerníkem"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Znovu"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Sdílet"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menu"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Hrát na Androidu"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "JEDEN KLEP. PŘESNÉ NAČASOVÁNÍ."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "HRÁT"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Žebříček"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Předvolby"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Klávesové zkratky"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "O hře Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Hlavní nabídka"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Jméno"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Volitelné — zobrazí se na kartě ke sdílení"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Zvuk"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Režim soustředění"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Ztiší oznámení během hry"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Klidný režim"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Bez konce hry — klidné tempo na trénink bez tlaku"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Ťuknutí"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Zpět"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Celá obrazovka"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Ukončit"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Jeden klep. Přesné načasování."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Zapojit se"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Zvol si unikátní @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Celkem"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Týden"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Zkusit znovu"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Žebříček nedostupný"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Zatím žádné skóre"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Smazat moje @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Toto @id je obsazené"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Ty"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Tvá skóre budou z žebříčku smazána"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Smazat"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Dal jsem %d v Pulse! Můj rekord je %d. Překonáš to?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Obrázek se nepodařilo vytvořit"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopírovat obrázek"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Zkopírováno!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Uložit obrázek…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Obrázek uložen"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Obrázek se nepodařilo uložit"

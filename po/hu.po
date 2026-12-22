@@ -1,0 +1,451 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: hu\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Nem sikerült menteni az előrehaladásodat"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Napi bónusz %d. nap: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr ""
+"Ez az asztali környezet nem engedi, hogy a Pulse némítsa az értesítéseket"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Megszerezted: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Gömbök"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klasszikus"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Gömb"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Szikra"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Penge"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prizma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Drágakő"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Glória"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Arany orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dyson-gömb"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cián"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Menta"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Ibolya"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Borostyán"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Naplemente"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Jég"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Űr"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Alkonyat"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Parázs"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Óceán"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Auróra"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Rózsa"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Szolár"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Nincs"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Üstökös"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Szalag"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Csillagpor"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Láng"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Szivárvány"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Testreszabás"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Mutatók"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Témák"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Hátterek"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Csíkok"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapszulát 7 napos sorozatért és új rekordért kapsz"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Nincs elég gömb"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "%d ◇ van, %d ◇ marad"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Vedd meg %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Aktív"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Használd"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Érd el a %d. fázist"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "KÖR"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "HATSZÖG"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "ÖTSZÖG"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "NÉGYZET"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "HÁROMSZÖG"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Játék"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "PAJZS"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — ÚJ!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "TÖKÉLETES! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "ÚJ ALAKZAT: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "%d. FÁZIS! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Semmi baj, folytasd"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "ÁTSZALADT RAJTA"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "MAJDNEM! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "HIBA %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ ebben a körben"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "%d. FÁZIS"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Játékhoz nyomj T-t vagy szóközt"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Újra"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Megosztás"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menü"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Játék Androidon"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "EGY ÉRINTÉS. TÖKÉLETES IDŐZÍTÉS."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "JÁTÉK"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Ranglista"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Beállítások"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Gyorsbillentyűk"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "A Pulse névjegye"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Főmenü"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Név"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Nem kötelező — a megosztókártyán jelenik meg"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Hang"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Fókusz mód"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Némítja az értesítéseket játék közben"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Nyugodt mód"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Nincs game over — nyugodt tempó a gyakorláshoz"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Érintés"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Vissza"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Teljes képernyő"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Kilépés"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Egy érintés. Tökéletes időzítés."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Csatlakozás"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Válassz egyedi @id-t"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Összes"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Hét"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Újra"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "A ranglista nem elérhető"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Még nincs pontszám"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "@id-m törlése"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Ez az @id foglalt"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Te"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "A pontszámaid törlődnek a ranglistáról"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "%d pontot értem el a Pulse-ban! A rekordom %d. Meg tudod verni?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Nem sikerült létrehozni a képet"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kép másolása"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Másolva!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Kép mentése…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Kép mentve"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Nem sikerült menteni a képet"

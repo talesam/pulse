@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: is\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Ekki tókst að vista framvinduna þína"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Dagsbónus dagur %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Þetta skjáborð leyfir Pulse ekki að þagga niður í tilkynningum"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Þú fékkst: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Kúlur"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassískt"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Kúla"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Neisti"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Blað"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Gimsteinn"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Baugur"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Gullkúla"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonkúla"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Blágrænn"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Minta"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Fjólublátt"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Raf"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Sólsetur"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Ís"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Tóm"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Rokkur"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Glóð"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Haf"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Norðurljós"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Rós"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Sól"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Engin"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Halastjarna"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Borði"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Stjörnuryk"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Logi"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Regnbogi"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Sérsníða"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Vísar"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Þemu"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Bakgrunnar"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Slóðir"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Hylki fást fyrir 7 daga í röð og ný met"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Ekki nógu margar kúlur"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Þú átt %d ◇, þú átt %d ◇ eftir"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Kaupa %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Hætta við"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Í notkun"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Nota"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Náðu áfanga %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "HRINGUR"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "SEXHYRNINGUR"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "FIMMHYRNINGUR"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "FERNINGUR"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "ÞRÍHYRNINGUR"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Leikur"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "SKJÖLDUR"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "MET %d — NÝTT!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "MET %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "FULLKOMIÐ! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NÝTT FORM: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "ÁFANGI %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Allt í lagi, haltu áfram"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "FÓR BEINT Í GEGN"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "NÆSTUM! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "MISSTIR UM %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ í þessari umferð"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "ÁFANGI %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Ýttu á T eða bilstöngina til að spila"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Aftur"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Deila"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Valmynd"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Spila á Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "EIN SNERTING. FULLKOMIN TÍMASETNING."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "SPILA"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Stigatafla"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Kjörstillingar"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Flýtilyklar"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Um Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Aðalvalmynd"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Nafn"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Valfrjálst — birtist á deilikortinu þínu"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Hljóð"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Fókusstilling"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Þaggar tilkynningar meðan þú spilar"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Róleg stilling"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Ekkert game over — rólegur taktur til æfinga"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Snerting"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Til baka"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Fylla skjá"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Hætta"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Ein snerting. Fullkomin tímasetning."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Taka þátt"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Veldu einstakt @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Heild"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Vika"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Reyna aftur"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Næ ekki í listann"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Engin stig ennþá"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Eyða @id mínu"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Þetta @id er frátekið"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Þú"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Stigunum þínum verður eytt af stigatöflunni"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Eyða"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Ég fékk %d í Pulse! Metið mitt er %d. Geturðu slegið það?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Ekki tókst að búa til myndina"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Afrita mynd"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Afritað!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Vista mynd…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Mynd vistuð"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Ekki tókst að vista myndina"

@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: bg\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Напредъкът ти не можа да бъде запазен"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Дневен бонус, ден %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Тази работна среда не позволява на Pulse да заглушава известията"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Получи: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Сфери"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Класика"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Сфера"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Искра"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Острие"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Призма"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Самоцвет"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Ореол"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Златна сфера"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Сфера на Дайсън"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Циан"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Маджента"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Мента"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Лилаво"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Кехлибар"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Залез"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Лед"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Пустота"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Здрач"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Жарава"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Океан"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Сияние"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Роза"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Слънчев"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Без"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Комета"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Лента"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Неон"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Звезден прах"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Пламък"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Дъга"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Оформление"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Стрелки"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Теми"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Фонове"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Следи"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Капсули — за серия от 7 дни и нови рекорди"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Недостатъчно сфери"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Имате %d ◇, ще останат %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Купи %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Отказ"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Активно"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Използвай"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Достигни фаза %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "КРЪГ"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "ШЕСТОЪГЪЛНИК"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "ПЕТОЪГЪЛНИК"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "КВАДРАТ"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "ТРИЪГЪЛНИК"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Игра"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "ЩИТ"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "РЕКОРД %d — НОВ!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "РЕКОРД %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "ПЕРФЕКТНО! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "НОВА ФОРМА: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "ФАЗА %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Всичко е наред, продължавай"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "ПРЕМИНА ПРЕЗ"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "ЗА МАЛКО! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "ПРОПУСК С %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ този рунд"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "ФАЗА %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Натисни T или интервал, за да играеш"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Отново"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Сподели"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Меню"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Играй на Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ЕДНО ДОКОСВАНЕ. ПЕРФЕКТЕН МОМЕНТ."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "ИГРАЙ"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Класация"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Предпочитания"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Клавишни комбинации"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Относно Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Главно меню"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Име"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "По избор — вижда се на картата за споделяне"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Звук"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Режим фокус"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Заглушава известията по време на игра"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Спокоен режим"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Без край на играта — спокойно темпо за трениране"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Докосване"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Назад"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Цял екран"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Изход"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Едно докосване. Перфектен момент."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Участвай"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Избери уникален @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Общо"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Седмица"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Опитай отново"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Няма връзка с класацията"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Още няма резултати"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Изтрий моето @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Това @id е заето"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Ти"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Резултатите ти ще бъдат изтрити от класацията"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Изтрий"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Направих %d в Pulse! Рекордът ми е %d. Можеш ли да го биеш?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Изображението не можа да бъде създадено"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Копирай изображението"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Копирано!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Запази изображението…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Изображението е запазено"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Изображението не можа да бъде запазено"

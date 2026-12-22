@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: et\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Sinu edenemist ei saanud salvestada"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Päevaboonus, päev %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "See töölaud ei luba Pulse'il märguandeid vaigistada"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Said: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Kerad"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassika"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Kera"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Säde"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Tera"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Kalliskivi"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Kuldne orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysoni sfäär"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Tsüaan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Münt"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violetne"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Merivaik"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Loojang"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Jää"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Tühjus"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Videvik"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Hõõg"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Ookean"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Virmalised"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Roos"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Päike"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Puudub"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komeet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Pael"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neoon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Tähetolm"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Leek"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Vikerkaar"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Kohanda"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Osutid"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Teemad"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Taustad"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Jäljed"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapsleid saad 7 päeva järjest ja uute rekordite eest"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Kerasid pole piisavalt"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Sul on %d ◇, alles jääb %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Osta %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Tühista"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Kasutusel"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Kasuta"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Jõua faasi %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "RING"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "KUUSNURK"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "VIISNURK"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "RUUT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "KOLMNURK"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Mäng"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "KILP"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — UUS!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "IDEAALNE! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "UUS KUJU: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FAAS %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Kõik on hästi, jätka"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "LÄKS OTSE LÄBI"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "PEAAEGU! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "MÖÖDA %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ selles voorus"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FAAS %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Mängimiseks vajuta T-klahvi või tühikut"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Uuesti"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Jaga"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Menüü"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Mängi Androidis"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ÜKS PUUDUTUS. TÄIUSLIK AJASTUS."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "MÄNGI"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Edetabel"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Eelistused"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Kiirklahvid"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Pulse'i teave"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Peamenüü"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Nimi"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Valikuline — kuvatakse jagamiskaardil"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Heli"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Fookusrežiim"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Vaigistab märguanded mängu ajal"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Rahulik režiim"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Ilma mängu lõputa — rahulik tempo harjutamiseks"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Puudutus"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Tagasi"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Täisekraan"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Välju"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Üks puudutus. Täiuslik ajastus."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Liitu"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Vali unikaalne @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Kokku"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Nädal"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Proovi uuesti"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Edetabel pole saadaval"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Tulemusi veel pole"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Kustuta mu @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "See @id on võetud"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Sina"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Sinu tulemused kustutatakse edetabelist"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Kustuta"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Sain Pulses %d! Minu rekord on %d. Kas suudad ületada?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Pilti ei saanud luua"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopeeri pilt"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopeeritud!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Salvesta pilt…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Pilt salvestatud"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Pilti ei saanud salvestada"

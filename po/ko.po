@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: ko\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "진행 상황을 저장할 수 없습니다"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "일일 보너스 %d일차: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "이 데스크톱에서는 Pulse가 알림을 음소거할 수 없습니다"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "%s 획득!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "오브"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "클래식"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "오브"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "스파크"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "블레이드"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "프리즘"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "젬"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "헤일로"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "골드 오브"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "다이슨 스피어"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "시안"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "마젠타"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "민트"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "바이올렛"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "앰버"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "선셋"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "아이스"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "공허"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "황혼"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "잉걸불"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "오션"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "오로라"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "로즈"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "솔라"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "없음"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "혜성"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "리본"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "네온"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "스타더스트"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "블레이즈"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "레인보우"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "꾸미기"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "포인터"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "테마"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "배경"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "트레일"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "캡슐은 7일 연속 보너스와 신기록으로 획득"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "오브가 부족합니다"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "보유 %d ◇ → 남는 %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "구매 %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "취소"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "장착됨"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "장착"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "페이즈 %d 도달 시 해제"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "원"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "육각형"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "오각형"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "사각형"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "삼각형"
+
+#: src/game.rs
+msgid "Game"
+msgstr "게임"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "방패"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "최고 %d — 신기록!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "최고 %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "퍼펙트! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "새 도형: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "페이즈 %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "괜찮아요, 계속해요"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "그냥 지나침"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "아깝다! %.2f초"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "%.2f초 빗나감"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ 이번 판"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "페이즈 %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "T 또는 스페이스바를 눌러 플레이하세요"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "다시 하기"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "공유"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "메뉴"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Android에서 플레이"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "한 번의 탭. 완벽한 타이밍."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "플레이"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "랭킹"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "기본 설정"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "키보드 단축키"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Pulse 정보"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "주 메뉴"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "이름"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "선택 사항 — 공유 카드에 표시됩니다"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "소리"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "집중 모드"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "플레이 중 알림을 음소거합니다"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "차분 모드"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "게임 오버 없음 — 차분한 리듬으로 연습"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "탭"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "뒤로"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "전체 화면"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "끝내기"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "한 번의 탭. 완벽한 타이밍."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "참가"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "고유한 @id를 정하세요"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "전체"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "주간"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "다시 시도"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "랭킹에 연결할 수 없음"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "아직 점수가 없습니다"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "내 @id 삭제"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "이미 사용 중인 @id"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "나"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "점수가 랭킹에서 삭제됩니다"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "삭제"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Pulse에서 %d점! 최고 기록은 %d. 넘을 수 있어?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "이미지를 만들 수 없습니다"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "이미지 복사"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "복사됨!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "이미지 저장…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "이미지를 저장했습니다"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "이미지를 저장할 수 없습니다"

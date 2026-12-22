@@ -1,0 +1,454 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the pulse-game package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr ""
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr ""
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr ""
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr ""
+
+#: src/app.rs
+msgid "Orbs"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Void"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr ""
+
+#: src/catalog.rs
+msgid "None"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr ""
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr ""
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr ""
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr ""
+
+#: src/customize.rs
+msgid "Themes"
+msgstr ""
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr ""
+
+#: src/customize.rs
+msgid "Trails"
+msgstr ""
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr ""
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr ""
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr ""
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr ""
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr ""
+
+#: src/customize.rs
+msgid "In use"
+msgstr ""
+
+#: src/customize.rs
+msgid "Use"
+msgstr ""
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr ""
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr ""
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr ""
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr ""
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr ""
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr ""
+
+#: src/game.rs
+msgid "Game"
+msgstr ""
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr ""
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr ""
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr ""
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr ""
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr ""
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr ""
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr ""
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr ""
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr ""
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr ""
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr ""
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr ""
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr ""
+
+#: src/game.rs
+msgid "Restart"
+msgstr ""
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr ""
+
+#: src/game.rs
+msgid "Menu"
+msgstr ""
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr ""
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr ""
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr ""
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr ""
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr ""
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr ""
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Name"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr ""
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Back"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr ""
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr ""
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr ""
+
+#: src/ranking.rs
+msgid "Join"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr ""
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Week"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr ""
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr ""
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr ""
+
+#: src/ranking.rs
+msgid "You"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr ""
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr ""
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr ""
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr ""
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr ""
+
+#: src/share.rs
+msgid "Copied!"
+msgstr ""
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr ""
+
+#: src/share.rs
+msgid "Image saved"
+msgstr ""
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr ""

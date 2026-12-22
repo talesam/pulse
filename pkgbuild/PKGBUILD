@@ -1,0 +1,64 @@
+# Maintainer: Tales A. Mendonça <talesam@gmail.com>
+
+pkgname=pulse-game
+_reponame=pulse
+pkgdesc="One-tap timing arcade game with unlockable looks and an online ranking"
+pkgver=$(date +%y.%m.%d)
+pkgrel=$(date +%H%M)
+arch=('x86_64')
+license=('LicenseRef-proprietary')
+url="https://github.com/talesam/${_reponame}"
+depends=(
+    'alsa-lib'
+    'glib2'
+    'glibc'
+    'graphene'
+    'gtk4>=4.20'
+    'hicolor-icon-theme'
+    'libadwaita>=1.8'
+    'libgcc'
+    'libsoup3'
+    'pango>=1.56'
+)
+makedepends=(
+    'cargo'
+    'gettext'
+    'git'
+)
+checkdepends=(
+    'appstream'
+    'desktop-file-utils'
+)
+source=("git+${url}.git")
+md5sums=('SKIP')
+
+prepare() {
+    cd "${srcdir}/${_reponame}"
+    cargo fetch --locked
+}
+
+build() {
+    cd "${srcdir}/${_reponame}"
+    make build
+}
+
+check() {
+    cd "${srcdir}/${_reponame}"
+    cargo test --release --locked
+    desktop-file-validate data/org.talesam.Pulse.desktop
+    appstreamcli validate --no-net data/org.talesam.Pulse.metainfo.xml
+}
+
+package() {
+    cd "${srcdir}/${_reponame}"
+
+    # Program, font, icon, launcher, metadata and translations
+    make install DESTDIR="${pkgdir}"
+
+    # License, once the project has one
+    if [ -f "LICENSE" ]; then
+        install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+    fi
+
+    install -Dm644 README.md "${pkgdir}/usr/share/doc/${pkgname}/README.md"
+}

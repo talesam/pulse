@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.talesam.Pulse</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Pulse</name>
+  <summary>One tap, perfect timing</summary>
+  <description>
+    <p>A pointer runs around a shape. Tap when it crosses the lit zone: the closer to the middle, the more it pays. Every hit turns it around and speeds it up.</p>
+    <ul>
+      <li>Five shapes, and phases that start over faster and tighter</li>
+      <li>Golden, double, ghost and shield zones</li>
+      <li>Pointers, themes, backgrounds and trails to unlock while playing</li>
+      <li>A serene mode without game over</li>
+      <li>An optional online ranking, without an account</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">org.talesam.Pulse.desktop</launchable>
+  <url type="homepage">https://pulse.talesam.org</url>
+  <developer id="org.talesam">
+    <name>Tales A. Mendonça</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <releases>
+    <release version="1.1.3" date="2026-12-22"/>
+  </releases>
+</component>

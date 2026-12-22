@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: sv\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Dina framsteg kunde inte sparas"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Daglig bonus dag %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Den här skrivbordsmiljön låter inte Pulse tysta aviseringar"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Du fick: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Orber"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassisk"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Orb"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Gnista"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Klinga"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Ädelsten"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Guld-orb"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonsfär"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cyan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Mint"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violett"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Bärnsten"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Solnedgång"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Is"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Tomhet"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Skymning"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Glöd"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Hav"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Norrsken"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Ros"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solar"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Ingen"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komet"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Band"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Stjärnstoft"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Flamma"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Regnbåge"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Anpassa"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Visare"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Teman"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Bakgrunder"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Spår"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapslar får du för 7 dagar i rad och nya rekord"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "För få orber"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Du har %d ◇, du får %d ◇ kvar"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Köp %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Aktiv"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Använd"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Nå fas %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "CIRKEL"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "HEXAGON"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "PENTAGON"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "KVADRAT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "TRIANGEL"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Spel"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "SKÖLD"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "REKORD %d — NYTT!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "REKORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "PERFEKT! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "NY FORM: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FAS %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Ingen fara, fortsätt"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "RAKT IGENOM"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "NÄRA! %.2fs IFRÅN"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "MISSADE MED %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ denna runda"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FAS %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Tryck på T eller blanksteg för att spela"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Om igen"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Dela"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Meny"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Spela på Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "ETT TRYCK. PERFEKT TAJMING."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "SPELA"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Topplista"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Tangentbordsgenvägar"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Om Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Huvudmeny"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Namn"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Valfritt — visas på ditt delningskort"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Ljud"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Fokusläge"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Tystar aviseringar medan du spelar"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Lugnt läge"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Inget game over — lugnt tempo för avslappnad träning"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tryck"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Tillbaka"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Helskärm"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Avsluta"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Ett tryck. Perfekt tajming."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Gå med"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Välj ditt unika @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Totalt"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Vecka"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Försök igen"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Ingen kontakt med listan"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Inga poäng än"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Radera mitt @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Det @id är upptaget"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Du"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Dina poäng raderas från rankningen"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Radera"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Jag fick %d i Pulse! Mitt rekord är %d. Kan du slå det?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Bilden kunde inte skapas"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopiera bild"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopierat!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Spara bild…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Bilden sparades"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Bilden kunde inte sparas"

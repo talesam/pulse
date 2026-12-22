@@ -1,0 +1,450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: fi\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Edistymistäsi ei voitu tallentaa"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Päiväbonus, päivä %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Tämä työpöytä ei anna Pulsen hiljentää ilmoituksia"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Sait: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Orbit"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Klassinen"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Orbi"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Kipinä"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Terä"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prisma"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Jalokivi"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Kultaorbi"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Dysonin pallo"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Syaani"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Minttu"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violetti"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Meripihka"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Iltarusko"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Jää"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Tyhjyys"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Hämärä"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Hiillos"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Meri"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Revontulet"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Ruusu"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Aurinko"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Ei mitään"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Komeetta"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Nauha"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Tähtipöly"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Liekki"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Sateenkaari"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Mukauta"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Osoittimet"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Teemat"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Taustat"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Vanat"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Kapseleita saa 7 päivän putkesta ja uusista ennätyksistä"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Orbit eivät riitä"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Sinulla on %d ◇, jäljelle jää %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Osta %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "Käytössä"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Käytä"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Saavuta vaihe %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "YMPYRÄ"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "KUUSIKULMIO"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "VIISIKULMIO"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "NELIÖ"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "KOLMIO"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Peli"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "KILPI"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "ENNÄTYS %d — UUSI!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "ENNÄTYS %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "TÄYDELLINEN! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "UUSI MUOTO: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "VAIHE %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "Ei hätää, jatka"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "MENI SUORAAN OHI"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "LÄHELLÄ! %.2fs OHI"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "OHI %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ tällä kierroksella"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "VAIHE %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Pelaa painamalla T:tä tai välilyöntiä"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Uudestaan"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Jaa"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Valikko"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Pelaa Androidilla"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "YKSI NAPAUTUS. TÄYDELLINEN AJOITUS."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "PELAA"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Tuloslista"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Asetukset"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Pikanäppäimet"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Tietoja: Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Päävalikko"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Nimi"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Valinnainen — näkyy jakokortissasi"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Ääni"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Keskittymistila"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Hiljentää ilmoitukset pelin ajaksi"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Rauhallinen tila"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Ei peli ohi -tilaa — rauhallinen tahti harjoitteluun"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Napautus"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Takaisin"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Koko näyttö"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Lopeta"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "Yksi napautus. Täydellinen ajoitus."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Liity"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Valitse ainutlaatuinen @id"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "Kaikki"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Viikko"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Yritä uudelleen"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Ei yhteyttä listaan"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Ei vielä tuloksia"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Poista oma @id"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Tuo @id on varattu"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Sinä"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Tuloksesi poistetaan rankingista"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Poista"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Sain %d pistettä Pulsessa! Ennätykseni on %d. Pystytkö parempaan?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Kuvaa ei voitu luoda"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Kopioi kuva"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Kopioitu!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Tallenna kuva…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Kuva tallennettu"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Kuvaa ei voitu tallentaa"

@@ -1,0 +1,451 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pulse-game\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"PO-Revision-Date: 2026-12-22 12:00-0300\n"
+"Last-Translator: Tales A. Mendonça\n"
+"Language-Team: ro\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);\n"
+
+#: src/app.rs
+msgid "Your progress could not be saved"
+msgstr "Progresul nu a putut fi salvat"
+
+#: src/app.rs
+msgid "Daily bonus day %d: +%d ◇"
+msgstr "Bonus zilnic ziua %d: +%d ◇"
+
+#: src/app.rs
+msgid "This desktop does not let Pulse silence notifications"
+msgstr "Acest desktop nu permite ca Pulse să oprească notificările"
+
+#: src/app.rs src/game.rs
+msgid "You got: %s!"
+msgstr "Ai primit: %s!"
+
+#: src/app.rs
+msgid "Orbs"
+msgstr "Sfere"
+
+#: src/catalog.rs
+msgid "Classic"
+msgstr "Clasic"
+
+#: src/catalog.rs
+msgid "Orb"
+msgstr "Sferă"
+
+#: src/catalog.rs
+msgid "Spark"
+msgstr "Scânteie"
+
+#: src/catalog.rs
+msgid "Blade"
+msgstr "Lamă"
+
+#: src/catalog.rs
+msgid "Prism"
+msgstr "Prismă"
+
+#: src/catalog.rs
+msgid "Gem"
+msgstr "Nestemată"
+
+#: src/catalog.rs
+msgid "Halo"
+msgstr "Halo"
+
+#: src/catalog.rs
+msgid "Gold Orb"
+msgstr "Orb auriu"
+
+#: src/catalog.rs
+msgid "Dyson Sphere"
+msgstr "Sfera Dyson"
+
+#: src/catalog.rs
+msgid "Cyan"
+msgstr "Cyan"
+
+#: src/catalog.rs
+msgid "Magenta"
+msgstr "Magenta"
+
+#: src/catalog.rs
+msgid "Mint"
+msgstr "Mentă"
+
+#: src/catalog.rs
+msgid "Violet"
+msgstr "Violet"
+
+#: src/catalog.rs
+msgid "Amber"
+msgstr "Chihlimbar"
+
+#: src/catalog.rs
+msgid "Sunset"
+msgstr "Apus"
+
+#: src/catalog.rs
+msgid "Ice"
+msgstr "Gheață"
+
+#: src/catalog.rs
+msgid "Void"
+msgstr "Vid"
+
+#: src/catalog.rs
+msgid "Dusk"
+msgstr "Amurg"
+
+#: src/catalog.rs
+msgid "Ember"
+msgstr "Jar"
+
+#: src/catalog.rs
+msgid "Ocean"
+msgstr "Ocean"
+
+#: src/catalog.rs
+msgid "Aurora"
+msgstr "Auroră"
+
+#: src/catalog.rs
+msgid "Rose"
+msgstr "Trandafir"
+
+#: src/catalog.rs
+msgid "Solar"
+msgstr "Solar"
+
+#: src/catalog.rs
+msgid "None"
+msgstr "Fără"
+
+#: src/catalog.rs
+msgid "Comet"
+msgstr "Cometă"
+
+#: src/catalog.rs
+msgid "Ribbon"
+msgstr "Panglică"
+
+#: src/catalog.rs
+msgid "Neon"
+msgstr "Neon"
+
+#: src/catalog.rs
+msgid "Stardust"
+msgstr "Praf de stele"
+
+#: src/catalog.rs
+msgid "Blaze"
+msgstr "Flacără"
+
+#: src/catalog.rs
+msgid "Rainbow"
+msgstr "Curcubeu"
+
+#: src/customize.rs src/menu.rs
+msgid "Customize"
+msgstr "Personalizare"
+
+#: src/customize.rs
+msgid "Pointers"
+msgstr "Indicatoare"
+
+#: src/customize.rs
+msgid "Themes"
+msgstr "Teme"
+
+#: src/customize.rs
+msgid "Backgrounds"
+msgstr "Fundaluri"
+
+#: src/customize.rs
+msgid "Trails"
+msgstr "Dâre"
+
+#: src/customize.rs
+msgid "Capsules come from 7-day streaks and new records"
+msgstr "Capsulele vin din serii de 7 zile și recorduri noi"
+
+#: src/customize.rs
+msgid "Not enough orbs"
+msgstr "Sfere insuficiente"
+
+#: src/customize.rs
+msgid "You have %d ◇ — you'll have %d ◇ left"
+msgstr "Ai %d ◇, vei rămâne cu %d ◇"
+
+#: src/customize.rs
+msgid "Buy %d"
+msgstr "Cumpără %d"
+
+#: src/customize.rs src/ranking.rs
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/customize.rs
+msgid "In use"
+msgstr "În uz"
+
+#: src/customize.rs
+msgid "Use"
+msgstr "Folosește"
+
+#: src/customize.rs
+msgid "Reach phase %d"
+msgstr "Atinge faza %d"
+
+#: src/game.rs
+msgid "CIRCLE"
+msgstr "CERC"
+
+#: src/game.rs
+msgid "HEXAGON"
+msgstr "HEXAGON"
+
+#: src/game.rs
+msgid "PENTAGON"
+msgstr "PENTAGON"
+
+#: src/game.rs
+msgid "SQUARE"
+msgstr "PĂTRAT"
+
+#: src/game.rs
+msgid "TRIANGLE"
+msgstr "TRIUNGHI"
+
+#: src/game.rs
+msgid "Game"
+msgstr "Joc"
+
+#: src/game.rs
+msgid "SHIELD"
+msgstr "SCUT"
+
+#: src/game.rs
+msgid "BEST %d — NEW!"
+msgstr "RECORD %d — NOU!"
+
+#: src/game.rs src/menu.rs src/share.rs
+msgid "BEST %d"
+msgstr "RECORD %d"
+
+#: src/game.rs
+msgid "PERFECT! ×%d"
+msgstr "PERFECT! ×%d"
+
+#: src/game.rs
+msgid "NEW SHAPE: %s"
+msgstr "FORMĂ NOUĂ: %s"
+
+#: src/game.rs
+msgid "PHASE %d! +%d ◇"
+msgstr "FAZA %d! +%d ◇"
+
+#: src/game.rs
+msgid "All good, keep going"
+msgstr "E în regulă, continuă"
+
+#: src/game.rs
+msgid "PASSED RIGHT THROUGH"
+msgstr "A TRECUT DIRECT"
+
+#: src/game.rs
+msgid "SO CLOSE! %.2fs OFF"
+msgstr "APROAPE! %.2fs"
+
+#: src/game.rs
+msgid "MISSED BY %.2fs"
+msgstr "RATAT CU %.2fs"
+
+#: src/game.rs
+msgid "+%d ◇ this run"
+msgstr "+%d ◇ în această rundă"
+
+#: src/game.rs src/ranking.rs src/share.rs
+msgid "PHASE %d"
+msgstr "FAZA %d"
+
+#: src/game.rs
+msgid "Press T or Space to play"
+msgstr "Apasă T sau Spațiu ca să joci"
+
+#: src/game.rs
+msgid "Restart"
+msgstr "Reîncepe"
+
+#: src/game.rs src/share.rs
+msgid "Share"
+msgstr "Distribuie"
+
+#: src/game.rs
+msgid "Menu"
+msgstr "Meniu"
+
+#: src/game.rs src/menu.rs src/preferences.rs
+msgid "Play on Android"
+msgstr "Joacă pe Android"
+
+#: src/menu.rs src/share.rs
+msgid "ONE TAP. PERFECT TIMING."
+msgstr "O ATINGERE. TIMING PERFECT."
+
+#: src/menu.rs
+msgid "PLAY"
+msgstr "JOACĂ"
+
+#: src/menu.rs src/ranking.rs
+msgid "Ranking"
+msgstr "Clasament"
+
+#: src/menu.rs src/preferences.rs
+msgid "Preferences"
+msgstr "Preferințe"
+
+#: src/menu.rs
+msgid "Keyboard Shortcuts"
+msgstr "Scurtături de tastatură"
+
+#: src/menu.rs
+msgid "About Pulse"
+msgstr "Despre Pulse"
+
+#: src/menu.rs
+msgid "Main Menu"
+msgstr "Meniu principal"
+
+#: src/preferences.rs
+msgid "Name"
+msgstr "Nume"
+
+#: src/preferences.rs
+msgid "Optional — shown on your share card"
+msgstr "Opțional — apare pe cardul de distribuire"
+
+#: src/preferences.rs
+msgid "Sound"
+msgstr "Sunet"
+
+#: src/preferences.rs
+msgid "Focus Mode"
+msgstr "Mod focalizare"
+
+#: src/preferences.rs
+msgid "Silences notifications while you play"
+msgstr "Oprește notificările în timpul jocului"
+
+#: src/preferences.rs
+msgid "Serene Mode"
+msgstr "Mod calm"
+
+#: src/preferences.rs
+msgid "No game over — relaxed rhythm for calm practice"
+msgstr "Fără game over — ritm calm pentru antrenament relaxat"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Atingere"
+
+#: src/preferences.rs
+msgid "Back"
+msgstr "Înapoi"
+
+#: src/preferences.rs
+msgid "Fullscreen"
+msgstr "Ecran complet"
+
+#: src/preferences.rs
+msgid "Quit"
+msgstr "Ieșire"
+
+#: src/preferences.rs
+msgid "One tap. Perfect timing."
+msgstr "O atingere. Timing perfect."
+
+#: src/ranking.rs
+msgid "Join"
+msgstr "Participă"
+
+#: src/ranking.rs
+msgid "Choose your unique @id"
+msgstr "Alege @id-ul tău unic"
+
+#: src/ranking.rs
+msgid "All-Time"
+msgstr "General"
+
+#: src/ranking.rs
+msgid "Week"
+msgstr "Săptămână"
+
+#: src/ranking.rs
+msgid "Try Again"
+msgstr "Încearcă din nou"
+
+#: src/ranking.rs
+msgid "Can't reach the ranking"
+msgstr "Clasamentul e inaccesibil"
+
+#: src/ranking.rs
+msgid "No scores yet"
+msgstr "Încă niciun scor"
+
+#: src/ranking.rs
+msgid "Delete my @id"
+msgstr "Șterge @id-ul meu"
+
+#: src/ranking.rs
+msgid "That @id is taken"
+msgstr "Acest @id e luat"
+
+#: src/ranking.rs
+msgid "You"
+msgstr "Tu"
+
+#: src/ranking.rs
+msgid "Your scores will be erased from the ranking"
+msgstr "Scorurile tale vor fi șterse din clasament"
+
+#: src/ranking.rs
+msgid "Delete"
+msgstr "Șterge"
+
+#: src/share.rs
+msgid "I scored %d in Pulse! My best is %d. Can you beat it?"
+msgstr "Am făcut %d în Pulse! Recordul meu e %d. Poți să-l depășești?"
+
+#: src/share.rs
+msgid "The image could not be created"
+msgstr "Imaginea nu a putut fi creată"
+
+#: src/share.rs
+msgid "Copy Image"
+msgstr "Copiază imaginea"
+
+#: src/share.rs
+msgid "Copied!"
+msgstr "Copiat!"
+
+#: src/share.rs
+msgid "Save Image…"
+msgstr "Salvează imaginea…"
+
+#: src/share.rs
+msgid "Image saved"
+msgstr "Imagine salvată"
+
+#: src/share.rs
+msgid "The image could not be saved"
+msgstr "Imaginea nu a putut fi salvată"
