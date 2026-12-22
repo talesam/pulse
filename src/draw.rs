@@ -1,10 +1,12 @@
 //! Drawing shared by the game, the menu, the previews and the share card.
 
+use std::cell::RefCell;
+use std::collections::HashMap;
 use std::f64::consts::{PI, TAU};
 
 use gtk::{gdk, graphene, gsk, prelude::*};
 
-use crate::shape::Point;
+use crate::shape::{Point, Shape};
 
 pub const INK: gdk::RGBA = rgb(0xe6edf3);
 pub const DIM: gdk::RGBA = rgb(0x909ca8);
@@ -152,6 +154,103 @@ pub fn noise(index: u32, channel: u32) -> f64 {
     f64::from(bits ^ (bits >> 15)) / f64::from(u32::MAX)
 }
 
+/// More than a run shows at once; past it, the cache starts over.
+const CACHED_PATHS: usize = 128;
+const CACHED_LAYOUTS: usize = 16;
+
+/// What a screen draws again on every frame. GSK rasterizes a stroke on the
+/// processor and keeps the result for as long as it gets the same path object;
+/// a render node it already drew is not drawn again.
+#[derive(Default)]
+pub struct Cache {
+    backdrop: RefCell<Option<DrawnBackdrop>>,
+    paths: RefCell<HashMap<[u64; 3], gsk::Path>>,
+    layouts: RefCell<HashMap<(String, u64), pango::Layout>>,
+}
+
+struct DrawnBackdrop {
+    background: String,
+    size: (f64, f64),
+    node: gsk::RenderNode,
+}
+
+impl Cache {
+    pub fn backdrop(&self, snapshot: &gtk::Snapshot, background: &str, size: (f64, f64)) {
+        let mut cached = self.backdrop.borrow_mut();
+        if cached
+            .as_ref()
+            .is_none_or(|cached| cached.background != background || cached.size != size)
+        {
+            let drawing = gtk::Snapshot::new();
+            backdrop(&drawing, background, size.0, size.1);
+            *cached = drawing.to_node().map(|node| DrawnBackdrop {
+                background: background.to_owned(),
+                size,
+                node,
+            });
+        }
+        if let Some(cached) = &*cached {
+            snapshot.append_node(&cached.node);
+        }
+    }
+
+    pub fn outline(&self, snapshot: &gtk::Snapshot, shape: &Shape, width: f64, color: gdk::RGBA) {
+        let path = self.path(shape, 0.0, 0.0, || path(shape.vertices(), true));
+        stroke(snapshot, &path, width, color);
+    }
+
+    /// The part of a shape within `half` of `center`, for parts that stay in place.
+    pub fn segment(
+        &self,
+        snapshot: &gtk::Snapshot,
+        shape: &Shape,
+        (center, half): (f64, f64),
+        width: f64,
+        color: gdk::RGBA,
+    ) {
+        let path = self.path(shape, center, half, || {
+            path(&shape.segment(center, half), false)
+        });
+        stroke(snapshot, &path, width, color);
+    }
+
+    fn path(
+        &self,
+        shape: &Shape,
+        center: f64,
+        half: f64,
+        build: impl FnOnce() -> gsk::Path,
+    ) -> gsk::Path {
+        // No two shapes of a screen have the same perimeter.
+        let key = [shape.perimeter, center, half].map(f64::to_bits);
+        let mut paths = self.paths.borrow_mut();
+        if paths.len() >= CACHED_PATHS && !paths.contains_key(&key) {
+            paths.clear();
+        }
+        paths.entry(key).or_insert_with(build).clone()
+    }
+
+    pub fn text(
+        &self,
+        snapshot: &gtk::Snapshot,
+        context: &pango::Context,
+        text: &str,
+        center: Point,
+        size: f64,
+        color: gdk::RGBA,
+    ) {
+        let key = (text.to_owned(), size.to_bits());
+        let mut layouts = self.layouts.borrow_mut();
+        if layouts.len() >= CACHED_LAYOUTS && !layouts.contains_key(&key) {
+            layouts.clear();
+        }
+        let layout = layouts
+            .entry(key)
+            .or_insert_with(|| layout(context, text, size));
+        append_centered(snapshot, layout, center, color);
+    }
+}
+
 fn point(at: Point) -> graphene::Point {
     graphene::Point::new(at.x as f32, at.y as f32)
 }
@@ -211,7 +310,14 @@ fn stroke(snapshot: &gtk::Snapshot, path: &gsk::Path, width: f64, color: gdk::RG
 }
 
 pub fn line(snapshot: &gtk::Snapshot, from: Point, to: Point, width: f64, color: gdk::RGBA) {
-    stroke(snapshot, &path(&[from, to], false), width, color);
+    // A turned rectangle stays on the GPU, where a stroke would be rasterized.
+    let (x, y) = (to.x - from.x, to.y - from.y);
+    let length = x.hypot(y);
+    snapshot.save();
+    snapshot.translate(&point(from));
+    snapshot.rotate(y.atan2(x).to_degrees() as f32);
+    snapshot.append_color(&color, &rect(0.0, -width / 2.0, length, width));
+    snapshot.restore();
 }
 
 pub fn polyline(snapshot: &gtk::Snapshot, points: &[Point], width: f64, color: gdk::RGBA) {
@@ -252,11 +358,24 @@ pub fn text(
     size: f64,
     color: gdk::RGBA,
 ) {
+    append_centered(snapshot, &layout(context, text, size), center, color);
+}
+
+fn layout(context: &pango::Context, text: &str, size: f64) -> pango::Layout {
     let mut font = pango::FontDescription::from_string("Rubik Bold");
     font.set_absolute_size(size * f64::from(pango::SCALE));
     let layout = pango::Layout::new(context);
     layout.set_font_description(Some(&font));
     layout.set_text(text);
+    layout
+}
+
+fn append_centered(
+    snapshot: &gtk::Snapshot,
+    layout: &pango::Layout,
+    center: Point,
+    color: gdk::RGBA,
+) {
     let (width, height) = layout.size();
     let scale = f64::from(pango::SCALE);
     snapshot.save();
@@ -264,7 +383,7 @@ pub fn text(
         center.x - f64::from(width) / scale / 2.0,
         center.y - f64::from(height) / scale / 2.0,
     )));
-    snapshot.append_layout(&layout, &color);
+    snapshot.append_layout(layout, &color);
     snapshot.restore();
 }
 

@@ -27,6 +27,7 @@ pub struct MenuView {
     motion_left: Cell<f64>,
     last_frame: Cell<Option<i64>>,
     ticking: Cell<bool>,
+    cache: draw::Cache,
 }
 
 struct Field {
@@ -146,6 +147,7 @@ impl MenuView {
             motion_left: Cell::new(MOTION_SECONDS),
             last_frame: Cell::new(None),
             ticking: Cell::new(false),
+            cache: draw::Cache::default(),
         });
 
         let refresh = {
@@ -260,7 +262,9 @@ impl MenuView {
     fn draw(&self, app: &App, canvas: &Canvas, snapshot: &gtk::Snapshot) {
         let (width, height) = (f64::from(canvas.width()), f64::from(canvas.height()));
         let progress = app.progress();
-        draw::backdrop(snapshot, progress.equipped(Kind::Background), width, height);
+        let cache = &self.cache;
+        let background = progress.equipped(Kind::Background);
+        cache.backdrop(snapshot, background, (width, height));
 
         let accent = app.accent();
         let field = field(width, height);
@@ -272,15 +276,10 @@ impl MenuView {
         snapshot.scale(field.unit as f32, field.unit as f32);
         let shape = Shape::new(6, 250.0);
         let echo = Shape::new(6, 300.0);
-        draw::outline(snapshot, echo.vertices(), 2.0, draw::alpha(accent, 0.06));
-        draw::outline(
-            snapshot,
-            shape.vertices(),
-            6.0,
-            draw::alpha(draw::INK, 0.14),
-        );
-        let zone = shape.segment(shape.perimeter * 0.125, shape.perimeter * 0.04);
-        draw::polyline(snapshot, &zone, 12.0, draw::alpha(accent, 0.45));
+        cache.outline(snapshot, &echo, 2.0, draw::alpha(accent, 0.06));
+        cache.outline(snapshot, &shape, 6.0, draw::alpha(draw::INK, 0.14));
+        let zone = (shape.perimeter * 0.125, shape.perimeter * 0.04);
+        cache.segment(snapshot, &shape, zone, 12.0, draw::alpha(accent, 0.45));
         let position = self.orbit.get() * shape.perimeter;
         let at = shape.point_at(position);
         let across = shape.tangent_at(position).orthogonal();
@@ -295,10 +294,10 @@ impl MenuView {
 
         let context = canvas.pango_context();
         let title = Point::new(0.0, -384.0);
-        draw::text(snapshot, &context, "PULSE", title, 104.0, draw::INK);
+        cache.text(snapshot, &context, "PULSE", title, 104.0, draw::INK);
         let tagline = tr("ONE TAP. PERFECT TIMING.");
         let below = Point::new(0.0, -310.0);
-        draw::text(snapshot, &context, &tagline, below, 26.0, draw::DIM);
+        cache.text(snapshot, &context, &tagline, below, 26.0, draw::DIM);
         snapshot.restore();
     }
 }
