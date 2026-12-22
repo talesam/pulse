@@ -47,6 +47,7 @@ pub struct App {
     pub random: Random,
     toasts: adw::ToastOverlay,
     accent_style: gtk::CssProvider,
+    styled_accent: Cell<Option<gdk::RGBA>>,
     focus_mode: Rc<FocusMode>,
     in_run: Cell<bool>,
     /// Keycode of the key that is down, on whatever screen it went down.
@@ -104,6 +105,7 @@ impl App {
             random: Random::new(),
             toasts,
             accent_style,
+            styled_accent: Cell::new(None),
             focus_mode: Rc::new(FocusMode::new()),
             in_run: Cell::new(false),
             held_key: Cell::new(None),
@@ -282,6 +284,10 @@ impl App {
 
     fn apply_accent(&self) {
         let accent = self.accent();
+        // Loading a style sheet restyles the whole window.
+        if self.styled_accent.replace(Some(accent)) == Some(accent) {
+            return;
+        }
         self.accent_style.load_from_string(&format!(
             ":root {{ --accent-bg-color: {accent}; --accent-color: {accent}; \
              --accent-fg-color: {}; }}",

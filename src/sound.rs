@@ -1,9 +1,11 @@
 //! Notes of the game. The audio device stays open only while a run needs it.
 
-use std::cell::RefCell;
 use std::num::NonZero;
+use std::sync::mpsc::{self, Receiver, Sender};
 
-use rodio::{DeviceSinkBuilder, MixerDeviceSink, Source, buffer::SamplesBuffer, cpal};
+use rodio::{
+    DeviceSinkBuilder, DeviceSinkError, MixerDeviceSink, Source, buffer::SamplesBuffer, cpal,
+};
 
 static HIT: &[u8] = include_bytes!("../data/audio/hit.wav");
 static MISS: &[u8] = include_bytes!("../data/audio/miss.wav");
@@ -12,63 +14,85 @@ const SAMPLE_RATE: NonZero<u32> = NonZero::new(44_100).expect("not zero");
 /// About 12 ms, for the note to come with the tap.
 const BUFFER_FRAMES: u32 = 512;
 
+enum Command {
+    Open,
+    Close,
+    Play(SamplesBuffer, f32),
+}
+
+/// Opening a device takes long enough to drop frames, so a thread does it.
 pub struct Sound {
-    sink: RefCell<Option<MixerDeviceSink>>,
-    hit: Vec<f32>,
-    miss: Vec<f32>,
+    commands: Sender<Command>,
+    hit: SamplesBuffer,
+    miss: SamplesBuffer,
 }
 
 impl Sound {
     pub fn new() -> Self {
+        let (commands, received) = mpsc::channel();
+        std::thread::spawn(move || serve(&received));
+        let buffer = |wav| SamplesBuffer::new(NonZero::<u16>::MIN, SAMPLE_RATE, samples(wav));
         Self {
-            sink: RefCell::default(),
-            hit: samples(HIT),
-            miss: samples(MISS),
+            commands,
+            hit: buffer(HIT),
+            miss: buffer(MISS),
         }
     }
 
     pub fn open(&self) {
-        if self.sink.borrow().is_some() {
-            return;
-        }
-        let sink = DeviceSinkBuilder::from_default_device().and_then(|builder| {
-            builder
-                .with_buffer_size(cpal::BufferSize::Fixed(BUFFER_FRAMES))
-                .with_error_callback(|error| eprintln!("sound: {error}"))
-                .open_sink_or_fallback()
-        });
-        match sink {
-            Ok(mut sink) => {
-                sink.log_on_drop(false);
-                self.sink.replace(Some(sink));
-            }
-            Err(error) => eprintln!("sound: {error}"),
-        }
+        self.send(Command::Open);
     }
 
     pub fn close(&self) {
-        self.sink.take();
+        self.send(Command::Close);
     }
 
     pub fn play_hit(&self, semitones: i32) {
-        self.play(&self.hit, 2.0_f32.powf(semitones as f32 / 12.0));
+        let speed = 2.0_f32.powf(semitones as f32 / 12.0);
+        self.send(Command::Play(self.hit.clone(), speed));
     }
 
     pub fn play_first_of_two(&self) {
-        self.play(&self.hit, 1.5);
+        self.send(Command::Play(self.hit.clone(), 1.5));
     }
 
     pub fn play_miss(&self) {
-        self.play(&self.miss, 1.0);
+        self.send(Command::Play(self.miss.clone(), 1.0));
     }
 
-    fn play(&self, samples: &[f32], speed: f32) {
-        if let Some(sink) = self.sink.borrow().as_ref() {
-            let mono = NonZero::<u16>::MIN;
-            sink.mixer()
-                .add(SamplesBuffer::new(mono, SAMPLE_RATE, samples).speed(speed));
+    fn send(&self, command: Command) {
+        if self.commands.send(command).is_err() {
+            eprintln!("sound: its thread ended");
         }
     }
+}
+
+fn serve(commands: &Receiver<Command>) {
+    let mut sink = None;
+    for command in commands {
+        match command {
+            Command::Open if sink.is_none() => match open_device() {
+                Ok(opened) => sink = Some(opened),
+                Err(error) => eprintln!("sound: {error}"),
+            },
+            Command::Open => {}
+            Command::Close => sink = None,
+            Command::Play(samples, speed) => {
+                if let Some(sink) = &sink {
+                    sink.mixer().add(samples.speed(speed));
+                }
+            }
+        }
+    }
+}
+
+fn open_device() -> Result<MixerDeviceSink, DeviceSinkError> {
+    let mut sink = DeviceSinkBuilder::from_default_device()?
+        .with_buffer_size(cpal::BufferSize::Fixed(BUFFER_FRAMES))
+        .with_error_callback(|error| eprintln!("sound: {error}"))
+        .open_sink_or_fallback()?;
+    sink.log_on_drop(false);
+    Ok(sink)
 }
 
 /// Samples of an embedded 16-bit mono WAV file.

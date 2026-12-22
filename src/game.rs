@@ -124,6 +124,7 @@ pub struct GameView {
     tick: RefCell<Option<gtk::TickCallbackId>>,
     /// The player went to another window; their next tap resumes the run.
     paused: Cell<bool>,
+    cache: draw::Cache,
     result_locked: Cell<bool>,
 }
 
@@ -180,6 +181,7 @@ impl GameView {
             last_frame: Cell::new(None),
             tick: RefCell::default(),
             paused: Cell::new(false),
+            cache: draw::Cache::default(),
             result_locked: Cell::new(false),
         });
         view.connect(&page);
@@ -520,18 +522,30 @@ impl GameView {
     fn draw(&self, canvas: &Canvas, snapshot: &gtk::Snapshot) {
         let (width, height) = (f64::from(canvas.width()), f64::from(canvas.height()));
         let progress = self.app.progress();
-        draw::backdrop(snapshot, progress.equipped(Kind::Background), width, height);
+        let background = progress.equipped(Kind::Background);
+        self.cache.backdrop(snapshot, background, (width, height));
 
         let available = height - HEADER_HEIGHT;
-        let unit = (width / 620.0).min(available / 690.0).max(0.0);
-        let random = &self.app.random;
+        let unit = (width / 620.0).min(available / 690.0);
+        if unit <= 0.0 {
+            return;
+        }
         let effects = self.effects.borrow();
         let shake = if canvas.settings().is_gtk_enable_animations() {
             effects.shake
         } else {
             0.0
         };
-        let jolt = |shake: f64| (random.share() * 2.0 - 1.0) * shake;
+        // Whole pixels, for the strokes already rasterized to serve again.
+        let pixel = unit
+            * canvas
+                .native()
+                .and_then(|native| native.surface())
+                .map_or(1.0, |surface| surface.scale());
+        let sway = |turns: f64| {
+            let wave = (effects.time * turns * std::f64::consts::TAU).sin();
+            ((shake * wave * pixel).round() / pixel) as f32
+        };
         snapshot.save();
         snapshot.translate(&graphene::Point::new(
             (width / 2.0) as f32,
@@ -540,10 +554,7 @@ impl GameView {
         snapshot.scale(unit as f32, unit as f32);
 
         snapshot.save();
-        snapshot.translate(&graphene::Point::new(
-            jolt(shake) as f32,
-            jolt(shake) as f32,
-        ));
+        snapshot.translate(&graphene::Point::new(sway(9.0), sway(7.0)));
         self.draw_field(snapshot, &effects);
         snapshot.restore();
         self.draw_words(canvas, snapshot, &effects);
@@ -572,7 +583,7 @@ impl GameView {
                 ring,
             );
         } else {
-            draw::outline(snapshot, shape.vertices(), OUTLINE_WIDTH, ring);
+            self.cache.outline(snapshot, shape, OUTLINE_WIDTH, ring);
         }
 
         let at = shape.point_at(engine.pointer);
@@ -594,22 +605,24 @@ impl GameView {
                     Zone::Ghost => draw::GHOST,
                     Zone::Shield => draw::SHIELD,
                 };
-                let zone = shape.segment(target.center, engine.zone_half);
+                let zone = (target.center, engine.zone_half);
                 let (mut glow, mut glow_width) = (0.28 * strength, OUTLINE_WIDTH + 26.0);
                 if theme == "magenta" {
                     let breath = (effects.time * 4.5).sin();
                     glow *= 0.85 + 0.35 * breath;
                     glow_width += breath * 9.0;
                 }
-                draw::polyline(snapshot, &zone, glow_width, draw::alpha(color, glow));
-                draw::polyline(
+                let glow = draw::alpha(color, glow);
+                self.cache.segment(snapshot, shape, zone, glow_width, glow);
+                self.cache.segment(
                     snapshot,
-                    &zone,
+                    shape,
+                    zone,
                     OUTLINE_WIDTH + 8.0,
                     draw::alpha(color, strength),
                 );
             }
-            draw_theme(snapshot, theme, &engine, effects, accent);
+            draw_theme(snapshot, &self.cache, theme, &engine, effects, accent);
             let trail: Vec<Point> = effects.trail.iter().map(|(_, at)| *at).collect();
             draw::trail(
                 snapshot,
@@ -649,7 +662,9 @@ impl GameView {
         let engine = self.engine.borrow();
         let context = canvas.pango_context();
         let word = |text: &str, y: f64, size: f64, color| {
-            draw::text(snapshot, &context, text, Point::new(0.0, y), size, color);
+            let center = Point::new(0.0, y);
+            self.cache
+                .text(snapshot, &context, text, center, size, color);
         };
         if let Some(feedback) = &effects.feedback {
             let color = draw::alpha(feedback.color, feedback.strength);
@@ -699,6 +714,7 @@ fn serene_color(score: u32) -> gdk::RGBA {
 /// The signature of each theme; cyan stays clean on purpose.
 fn draw_theme(
     snapshot: &gtk::Snapshot,
+    cache: &draw::Cache,
     theme: &str,
     engine: &Engine,
     effects: &Effects,
@@ -738,7 +754,7 @@ fn draw_theme(
                 let color = draw::alpha(draw::mix(accent, pink, wave), 0.5);
                 let half = shape.perimeter / 96.0;
                 let center = share * shape.perimeter + half;
-                draw::polyline(snapshot, &shape.segment(center, half), OUTLINE_WIDTH, color);
+                cache.segment(snapshot, shape, (center, half), OUTLINE_WIDTH, color);
             }
         }
         "ice" => {
