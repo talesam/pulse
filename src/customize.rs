@@ -207,7 +207,7 @@ fn draw_preview(snapshot: &gtk::Snapshot, item: &Item, accent: gtk::gdk::RGBA) {
             snapshot.scale(0.72, 0.72);
             let travel = Point::new(1.0, 0.0);
             let origin = Point::new(0.0, 0.0);
-            draw::pointer(snapshot, item.id, origin, travel, draw::INK, 0.0);
+            draw::Cache::default().pointer(snapshot, item.id, origin, travel, draw::INK, 0.0);
         }
         Kind::Theme => {
             let color = draw::accent(item.id);

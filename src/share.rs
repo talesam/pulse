@@ -94,7 +94,7 @@ impl Card {
         draw::polyline(snapshot, &segment, 18.0, accent);
         snapshot.save();
         snapshot.scale(1.5, 1.5);
-        draw::pointer(
+        draw::Cache::default().pointer(
             snapshot,
             &self.pointer,
             enlarged(shape.point_at(position)),
@@ -177,16 +177,14 @@ fn trophy(snapshot: &gtk::Snapshot, center: Point, size: f64) {
         draw::line(snapshot, place(x1, y1), place(x2, y2), 4.5, draw::GOLD);
     }
     let handle = std::f64::consts::PI * 0.9;
+    let cache = draw::Cache::default();
     for (x, start) in [(-1.05, 0.55), (1.05, -0.45)] {
-        let turn = (std::f64::consts::PI * start, handle);
-        draw::arc(
-            snapshot,
-            place(x, -0.45),
-            size * 0.42,
-            turn,
-            4.5,
-            draw::GOLD,
-        );
+        let center = place(x, -0.45);
+        let span = (std::f64::consts::PI * start, handle);
+        snapshot.save();
+        snapshot.translate(&graphene::Point::new(center.x as f32, center.y as f32));
+        cache.arc(snapshot, "handle", size * 0.42, span, 4.5, draw::GOLD);
+        snapshot.restore();
     }
 }
 

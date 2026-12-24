@@ -2,6 +2,7 @@
 //! buttons come with the result.
 
 use std::cell::{Cell, RefCell};
+use std::f64::consts::TAU;
 use std::rc::Rc;
 use std::time::Duration;
 
@@ -12,10 +13,10 @@ use crate::app::{App, orbs_label, orbs_text, prize_text};
 use crate::canvas::Canvas;
 use crate::catalog::Kind;
 use crate::draw;
-use crate::engine::{Engine, Event, Miss, SIDES, Zone};
+use crate::engine::{Engine, Event, Miss, RADIUS, SIDES, Zone};
 use crate::progress::Prize;
 use crate::random::Random;
-use crate::shape::Point;
+use crate::shape::{Point, Shape};
 use crate::share::{self, Card};
 use crate::text::{fill, msgid, tr};
 
@@ -543,7 +544,7 @@ impl GameView {
                 .and_then(|native| native.surface())
                 .map_or(1.0, |surface| surface.scale());
         let sway = |turns: f64| {
-            let wave = (effects.time * turns * std::f64::consts::TAU).sin();
+            let wave = (effects.time * turns * TAU).sin();
             ((shake * wave * pixel).round() / pixel) as f32
         };
         snapshot.save();
@@ -575,13 +576,7 @@ impl GameView {
             ring = draw::mix(ring, draw::SHIELD, 0.5);
         }
         if engine.shape_index == 0 {
-            draw::ring(
-                snapshot,
-                Point::new(0.0, 0.0),
-                crate::engine::RADIUS,
-                OUTLINE_WIDTH,
-                ring,
-            );
+            draw::ring(snapshot, Point::new(0.0, 0.0), RADIUS, OUTLINE_WIDTH, ring);
         } else {
             self.cache.outline(snapshot, shape, OUTLINE_WIDTH, ring);
         }
@@ -606,14 +601,14 @@ impl GameView {
                     Zone::Shield => draw::SHIELD,
                 };
                 let zone = (target.center, engine.zone_half);
-                let (mut glow, mut glow_width) = (0.28 * strength, OUTLINE_WIDTH + 26.0);
+                let glow = 0.28 * strength;
                 if theme == "magenta" {
-                    let breath = (effects.time * 4.5).sin();
-                    glow *= 0.85 + 0.35 * breath;
-                    glow_width += breath * 9.0;
+                    self.draw_breathing_glow(snapshot, shape, zone, color, (glow, effects.time));
+                } else {
+                    let glow = draw::alpha(color, glow);
+                    self.cache
+                        .segment(snapshot, shape, zone, OUTLINE_WIDTH + 26.0, glow);
                 }
-                let glow = draw::alpha(color, glow);
-                self.cache.segment(snapshot, shape, zone, glow_width, glow);
                 self.cache.segment(
                     snapshot,
                     shape,
@@ -648,7 +643,7 @@ impl GameView {
         }
 
         let tangent = shape.tangent_at(engine.pointer);
-        draw::pointer(
+        self.cache.pointer(
             snapshot,
             progress.equipped(Kind::Pointer),
             at,
@@ -656,6 +651,27 @@ impl GameView {
             if engine.alive { draw::INK } else { draw::MISS },
             effects.time,
         );
+    }
+
+    /// Two strokes of fixed width that fade into each other: a width that changed
+    /// with every frame would be rasterized with every frame.
+    fn draw_breathing_glow(
+        &self,
+        snapshot: &gtk::Snapshot,
+        shape: &Shape,
+        zone: (f64, f64),
+        color: gdk::RGBA,
+        (glow, time): (f64, f64),
+    ) {
+        let breath = (time * 4.5).sin();
+        let glow = glow * (0.85 + 0.35 * breath);
+        let outside = glow * (0.5 + 0.5 * breath);
+        // Over the wide stroke, this adds up to `glow`.
+        let inside = 1.0 - (1.0 - glow) / (1.0 - outside);
+        for (width, strength) in [(43.0, outside), (25.0, inside)] {
+            let color = draw::alpha(color, strength);
+            self.cache.segment(snapshot, shape, zone, width, color);
+        }
     }
 
     fn draw_words(&self, canvas: &Canvas, snapshot: &gtk::Snapshot, effects: &Effects) {
@@ -666,6 +682,14 @@ impl GameView {
             self.cache
                 .text(snapshot, &context, text, center, size, color);
         };
+        if effects.time == 0.0 {
+            // Loading a font size takes milliseconds: before the first tap, in a
+            // color too faint to show, not on the frame of a hit.
+            let unseen = draw::alpha(draw::INK, 0.001);
+            word("0123456789", -15.0, 120.0, unseen);
+            word("×0123456789", 78.0, 46.0, unseen);
+            word(&tr("PERFECT! ×%d"), -316.0, 40.0, unseen);
+        }
         if let Some(feedback) = &effects.feedback {
             let color = draw::alpha(feedback.color, feedback.strength);
             word(&feedback.text, -316.0, 40.0, color);
@@ -730,11 +754,21 @@ fn draw_theme(
             }
         }
         "violet" => {
-            let position = (time * 0.16).fract() * shape.perimeter;
-            let beam = shape.segment(position, shape.perimeter * 0.025);
+            let turn = (time * 0.16).fract();
+            let beam = shape.segment(turn * shape.perimeter, shape.perimeter * 0.025);
             let light = draw::rgb(0xd9b8ff);
-            draw::polyline(snapshot, &beam, 26.0, draw::alpha(light, 0.20));
-            draw::polyline(snapshot, &beam, 10.0, draw::alpha(light, 0.55));
+            for (width, strength) in [(26.0, 0.20), (10.0, 0.55)] {
+                let color = draw::alpha(light, strength);
+                if engine.shape_index == 0 {
+                    let sweep = 0.05 * TAU;
+                    let span = (turn * TAU - TAU / 4.0 - sweep / 2.0, sweep);
+                    cache.arc(snapshot, "beam", RADIUS, span, width, color);
+                } else if let [from, to] = beam[..] {
+                    draw::line(snapshot, from, to, width, color);
+                } else {
+                    draw::polyline(snapshot, &beam, width, color);
+                }
+            }
         }
         "amber" => {
             let at = shape.point_at(engine.pointer);
@@ -750,7 +784,7 @@ fn draw_theme(
             let pink = draw::rgb(0xff3d9a);
             for part in 0..48 {
                 let share = f64::from(part) / 48.0;
-                let wave = 0.5 + 0.5 * (share * std::f64::consts::TAU + time * 0.9).sin();
+                let wave = 0.5 + 0.5 * (share * TAU + time * 0.9).sin();
                 let color = draw::alpha(draw::mix(accent, pink, wave), 0.5);
                 let half = shape.perimeter / 96.0;
                 let center = share * shape.perimeter + half;
@@ -820,7 +854,7 @@ impl Effects {
 
     fn burst(&mut self, random: &Random, burst: &Burst, at: Point, color: gdk::RGBA) {
         for _ in 0..burst.count {
-            let (sin, cos) = random.between(0.0..std::f64::consts::TAU).sin_cos();
+            let (sin, cos) = random.between(0.0..TAU).sin_cos();
             let speed = random.between(burst.speed.clone());
             self.particles.push(Particle {
                 at,
