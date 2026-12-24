@@ -688,7 +688,8 @@ impl GameView {
             let unseen = draw::alpha(draw::INK, 0.001);
             word("0123456789", -15.0, 120.0, unseen);
             word("×0123456789", 78.0, 46.0, unseen);
-            word(&tr("PERFECT! ×%d"), -316.0, 40.0, unseen);
+            let hit = fill(&tr("PERFECT! ×%d"), &[&1_234_567_890]);
+            word(&hit, -316.0, 40.0, unseen);
         }
         if let Some(feedback) = &effects.feedback {
             let color = draw::alpha(feedback.color, feedback.strength);
@@ -755,18 +756,19 @@ fn draw_theme(
         }
         "violet" => {
             let turn = (time * 0.16).fract();
-            let beam = shape.segment(turn * shape.perimeter, shape.perimeter * 0.025);
+            let beam = (engine.shape_index != 0)
+                .then(|| shape.segment(turn * shape.perimeter, shape.perimeter * 0.025));
             let light = draw::rgb(0xd9b8ff);
             for (width, strength) in [(26.0, 0.20), (10.0, 0.55)] {
                 let color = draw::alpha(light, strength);
-                if engine.shape_index == 0 {
-                    let sweep = 0.05 * TAU;
-                    let span = (turn * TAU - TAU / 4.0 - sweep / 2.0, sweep);
-                    cache.arc(snapshot, "beam", RADIUS, span, width, color);
-                } else if let [from, to] = beam[..] {
-                    draw::line(snapshot, from, to, width, color);
-                } else {
-                    draw::polyline(snapshot, &beam, width, color);
+                match beam.as_deref() {
+                    None => {
+                        let sweep = 0.05 * TAU;
+                        let span = (turn * TAU - TAU / 4.0 - sweep / 2.0, sweep);
+                        cache.arc(snapshot, "beam", RADIUS, span, width, color);
+                    }
+                    Some(&[from, to]) => draw::line(snapshot, from, to, width, color),
+                    Some(beam) => draw::polyline(snapshot, beam, width, color),
                 }
             }
         }
