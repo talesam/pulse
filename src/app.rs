@@ -20,6 +20,7 @@ use crate::text::{fill, tr};
 use crate::{customize, preferences, ranking};
 
 const STYLE: &str = "
+window.pulse { background-color: var(--window-bg-color); color: var(--window-fg-color); }
 .pulse-play { font-family: Rubik; font-size: 1.5rem; padding: 12px 36px; }
 .pulse-score { font-family: Rubik; font-weight: bold; font-size: 5.5rem; line-height: 1;
     color: var(--accent-color); }
@@ -86,6 +87,10 @@ impl App {
             .height_request(600)
             .content(&toasts)
             .build();
+        // User style sheets ask the compositor to blur behind every `.background`
+        // window, a cost per frame that the opaque backdrop hides.
+        window.remove_css_class("background");
+        window.add_css_class("pulse");
 
         let path = glib::user_data_dir()
             .join("pulse-game")
