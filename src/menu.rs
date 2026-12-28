@@ -7,22 +7,23 @@ use std::rc::Rc;
 use adw::prelude::*;
 use gtk::{gio, glib};
 
-use crate::app::{App, orbs_label, orbs_text};
+use crate::app::App;
 use crate::canvas::Canvas;
 use crate::catalog::Kind;
 use crate::draw;
-use crate::game::{HEADER_HEIGHT, hint, is_letter_t};
+use crate::game::{HEADER_HEIGHT, is_letter_t};
 use crate::shape::{Point, Shape};
 use crate::text::{fill, tr};
 
 /// The orbit rests after this long without anyone at the window.
 const MOTION_SECONDS: f64 = 30.0;
 const ORBIT_LAPS: f64 = 0.12;
-const FOOTER_HEIGHT: f64 = 84.0;
 
 pub struct MenuView {
     pub page: adw::NavigationPage,
     canvas: Canvas,
+    totals: gtk::Box,
+    bottom: gtk::Box,
     orbit: Cell<f64>,
     motion_left: Cell<f64>,
     last_frame: Cell<Option<i64>>,
@@ -35,15 +36,18 @@ struct Field {
     unit: f64,
 }
 
-/// Room between the header bar and the buttons, title included.
-fn field(width: f64, height: f64) -> Field {
-    let available = height - HEADER_HEIGHT - FOOTER_HEIGHT;
+/// Room between the totals and the buttons, title included.
+fn field(width: i32, height: i32, totals: &gtk::Box, bottom: &gtk::Box) -> Field {
+    let taken = |part: &gtk::Box| f64::from(part.measure(gtk::Orientation::Vertical, width).1);
+    let (top, footer) = (taken(totals), taken(bottom));
+    let (width, height) = (f64::from(width), f64::from(height));
+    let available = height - top - footer;
     let unit = (width / 640.0).min(available / 760.0).max(0.0);
     let content = 745.0 * unit;
     Field {
         center: Point::new(
             width / 2.0,
-            HEADER_HEIGHT + (available - content) / 2.0 + 440.0 * unit,
+            top + (available - content) / 2.0 + 440.0 * unit,
         ),
         unit,
     }
@@ -60,76 +64,87 @@ impl MenuView {
         let play = gtk::Button::builder()
             .label(tr("PLAY"))
             .action_name("win.play")
-            .css_classes(["pill", "suggested-action", "pulse-play"])
+            .css_classes(["pulse-button", "pulse-play"])
             .build();
-        let footer = gtk::Box::builder()
+        let button = |label: String, action: &str, width: i32| {
+            gtk::Button::builder()
+                .label(label)
+                .action_name(action)
+                .can_shrink(true)
+                .width_request(width)
+                .halign(gtk::Align::Center)
+                .css_classes(["pulse-button"])
+                .build()
+        };
+        let ranking = button(tr("Ranking"), "win.ranking", 232);
+        ranking.add_css_class("gold");
+        let pair = gtk::Box::builder()
             .spacing(12)
             .homogeneous(true)
             .halign(gtk::Align::Center)
-            .margin_start(12)
-            .margin_end(12)
-            .margin_bottom(24)
             .build();
-        for (label, action) in [
-            (tr("Customize"), "win.customize"),
-            (tr("Ranking"), "win.ranking"),
-        ] {
-            footer.append(
-                &gtk::Button::builder()
-                    .label(label)
-                    .action_name(action)
-                    .can_shrink(true)
-                    .css_classes(["pill"])
-                    .build(),
-            );
-        }
-
+        pair.append(&button(tr("Customize"), "win.customize", 156));
+        pair.append(&button(tr("Settings"), "win.preferences", 156));
         let bottom = gtk::Box::builder()
             .orientation(gtk::Orientation::Vertical)
             .spacing(12)
             .valign(gtk::Align::End)
+            .margin_start(12)
+            .margin_end(12)
+            .margin_bottom(12)
             .build();
+        bottom.append(&ranking);
+        bottom.append(&pair);
         bottom.append(
             &gtk::Label::builder()
-                .label(hint())
-                .wrap(true)
-                .justify(gtk::Justification::Center)
-                .margin_start(12)
-                .margin_end(12)
-                .css_classes(["dimmed"])
+                .label(concat!("v", env!("CARGO_PKG_VERSION")))
+                .css_classes(["pulse-menu-text", "dimmed", "caption"])
                 .build(),
         );
-        bottom.append(&footer);
+
+        let total = |classes: &[&str]| {
+            gtk::Label::builder()
+                .css_classes([&["pulse-menu-text", "numeric"], classes].concat())
+                .build()
+        };
+        let best = total(&["dimmed"]);
+        let orbs = total(&["pulse-orbs", "pulse-uppercase"]);
+        let totals = gtk::Box::builder()
+            .orientation(gtk::Orientation::Vertical)
+            .spacing(4)
+            .halign(gtk::Align::Center)
+            .valign(gtk::Align::Start)
+            .margin_top(HEADER_HEIGHT as i32)
+            .build();
+        totals.append(&best);
+        totals.append(&orbs);
 
         let overlay = gtk::Overlay::builder().child(&canvas).build();
         overlay.add_overlay(&play);
         overlay.add_overlay(&bottom);
+        overlay.add_overlay(&totals);
         overlay.connect_get_child_position({
             let play = play.clone();
+            let (totals, bottom) = (totals.clone(), bottom.clone());
             move |overlay, child| {
                 if child != play.upcast_ref::<gtk::Widget>() {
                     return None;
                 }
-                let field = field(f64::from(overlay.width()), f64::from(overlay.height()));
+                let field = field(overlay.width(), overlay.height(), &totals, &bottom);
                 let (_, size) = child.preferred_size();
+                let width = size.width().max((360.0 * field.unit) as i32);
+                let height = size.height().max((108.0 * field.unit) as i32);
                 Some(gtk::gdk::Rectangle::new(
-                    field.center.x as i32 - size.width() / 2,
-                    field.center.y as i32 - size.height() / 2,
-                    size.width(),
-                    size.height(),
+                    field.center.x as i32 - width / 2,
+                    field.center.y as i32 - height / 2,
+                    width,
+                    height,
                 ))
             }
         });
 
-        let best = gtk::Label::builder()
-            .css_classes(["dimmed", "heading", "numeric"])
-            .margin_start(6)
-            .build();
-        let orbs = orbs_label();
         let header = adw::HeaderBar::builder().show_title(false).build();
-        header.pack_start(&best);
         header.pack_end(&main_menu());
-        header.pack_end(&orbs);
 
         let toolbar = adw::ToolbarView::builder()
             .content(&overlay)
@@ -143,6 +158,8 @@ impl MenuView {
                 .child(&toolbar)
                 .build(),
             canvas,
+            totals,
+            bottom,
             orbit: Cell::new(0.0),
             motion_left: Cell::new(MOTION_SECONDS),
             last_frame: Cell::new(None),
@@ -158,7 +175,7 @@ impl MenuView {
                     return;
                 };
                 best.set_label(&fill(&tr("BEST %d"), &[&app.progress().best]));
-                orbs.set_label(&orbs_text(app.progress().orbs));
+                orbs.set_label(&format!("◇ {} {}", app.progress().orbs, tr("Orbs")));
                 view.canvas.queue_draw();
             }
         };
@@ -267,7 +284,7 @@ impl MenuView {
         cache.backdrop(snapshot, background, (width, height));
 
         let accent = app.accent();
-        let field = field(width, height);
+        let field = field(canvas.width(), canvas.height(), &self.totals, &self.bottom);
         snapshot.save();
         snapshot.translate(&gtk::graphene::Point::new(
             field.center.x as f32,
@@ -305,7 +322,7 @@ impl MenuView {
 fn main_menu() -> gtk::MenuButton {
     let menu = gio::Menu::new();
     for (label, action) in [
-        (tr("Preferences"), "win.preferences"),
+        (tr("Settings"), "win.preferences"),
         (tr("Keyboard Shortcuts"), "win.shortcuts"),
         (tr("Play on Android"), "win.android"),
         (tr("About Pulse"), "win.about"),

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: is\n"
@@ -25,11 +25,11 @@ msgstr "Dagsbónus dagur %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Þetta skjáborð leyfir Pulse ekki að þagga niður í tilkynningum"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Þú fékkst: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Kúlur"
 
@@ -310,8 +310,8 @@ msgid "Ranking"
 msgstr "Stigatafla"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Kjörstillingar"
+msgid "Settings"
+msgstr "Stillingar"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Ekkert game over — rólegur taktur til æfinga"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Snerting"
+msgid "LICENSES"
+msgstr "LEYFI"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Til baka"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "SLÖKKT"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "KVEIKT"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Snerting"
 
 #: src/preferences.rs
 msgid "Fullscreen"

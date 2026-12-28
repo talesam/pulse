@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: zh_TW\n"
@@ -25,11 +25,11 @@ msgstr "每日獎勵第%d天：+%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "此桌面不允許 Pulse 靜音通知"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "獲得：%s！"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "寶珠"
 
@@ -310,8 +310,8 @@ msgid "Ranking"
 msgstr "排行榜"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "偏好設定"
+msgid "Settings"
+msgstr "設定"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "沒有遊戲結束——節奏舒緩，輕鬆練習"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "點擊"
+msgid "LICENSES"
+msgstr "授權條款"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "返回"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "關"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "開"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "點擊"
 
 #: src/preferences.rs
 msgid "Fullscreen"

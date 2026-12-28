@@ -41,13 +41,25 @@ window.pulse {
     --destructive-color: oklab(from var(--destructive-bg-color) max(l, 0.85) a b);
     background-color: var(--window-bg-color); color: var(--window-fg-color); }
 label, image, button, entry, text, row, headerbar { color: inherit; }
-headerbar, headerbar > windowhandle { background: none; }
+window.pulse headerbar, window.pulse headerbar > windowhandle { background: none; }
 toast { background: #4a4a4f; color: white; }
 .accent { color: var(--accent-color); }
-.error, .destructive { color: var(--error-color); }
-.suggested-action { background: var(--accent-bg-color); color: var(--accent-fg-color); }
-.destructive-action { background: var(--destructive-bg-color); color: white; }
-.pulse-play { font-family: Rubik; font-size: 1.5rem; padding: 12px 36px; }
+.error, .destructive-action { color: var(--error-color); }
+.suggested-action { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
+.pulse-button, .pulse-entry { font-family: Rubik; font-weight: bold; text-transform: uppercase;
+    border-radius: 14px; padding: 8px 12px; background: #161b22;
+    border: 1px solid alpha(var(--accent-color), 0.55); }
+.pulse-button:hover, .pulse-button:active { background: #1f2731;
+    border-color: alpha(var(--accent-color), 0.9); }
+.pulse-button.gold { color: #ffc857; background: #1f2731; border-color: alpha(#ffc857, 0.8); }
+.pulse-button.gold:hover, .pulse-button.gold:active { background: #262f3b;
+    border-color: #ffc857; }
+.pulse-entry { text-transform: none; background: #1f2731; border-color: alpha(#ffc857, 0.7);
+    outline-color: alpha(#ffc857, 0.6); }
+.pulse-play { font-size: 2rem; }
+.pulse-settings { --window-bg-color: #0d1117; --dialog-bg-color: #0d1117; }
+.pulse-uppercase { text-transform: uppercase; }
+.pulse-menu-text { font-family: Rubik; font-weight: bold; }
 .pulse-score { font-family: Rubik; font-weight: bold; font-size: 5.5rem; line-height: 1;
     color: var(--accent-color); }
 .pulse-shield { color: #7dd3fc; font-weight: bold; }
@@ -61,7 +73,7 @@ toast { background: #4a4a4f; color: white; }
 .pulse-prize { background: alpha(var(--accent-color), 0.14); }
 .pulse-handle { font-weight: bold; }
 .pulse-orbs { color: #ffc857; font-weight: bold; }
-.pulse-toasts > toast { margin-bottom: 96px; }
+.pulse-toasts > toast { margin-bottom: 152px; }
 ";
 
 pub const PLAY_STORE: &str = "https://play.google.com/store/apps/details?id=org.talesam.pulse";

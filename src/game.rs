@@ -895,15 +895,15 @@ impl ResultPanel {
         let earned = label(&["pulse-tile", "pulse-orbs"]);
         let phase = label(&["pulse-tile", "heading"]);
         let prize = label(&["pulse-tile", "pulse-prize", "heading"]);
-        let button = |text: String, classes: &[&str]| {
+        let button = |text: String| {
             gtk::Button::builder()
                 .label(text)
-                .css_classes(classes.to_vec())
+                .css_classes(["pulse-button"])
                 .build()
         };
-        let again = button(tr("Restart"), &["pill", "suggested-action"]);
-        let share = button(tr("Share"), &["pill"]);
-        let menu = button(tr("Menu"), &["pill"]);
+        let again = button(tr("Restart"));
+        let share = button(tr("Share"));
+        let menu = button(tr("Menu"));
         menu.set_action_name(Some("navigation.pop"));
 
         let android = gtk::Button::builder()
@@ -914,7 +914,7 @@ impl ResultPanel {
                     .build(),
             )
             .action_name("win.android")
-            .css_classes(["pill", "flat"])
+            .css_classes(["pulse-button"])
             .build();
 
         let panel = gtk::Box::builder()

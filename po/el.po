@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: el\n"
@@ -27,11 +27,11 @@ msgstr ""
 "Αυτή η επιφάνεια εργασίας δεν επιτρέπει στο Pulse να κάνει σίγαση των "
 "ειδοποιήσεων"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Πήρες: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Σφαίρες"
 
@@ -312,8 +312,8 @@ msgid "Ranking"
 msgstr "Κατάταξη"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Προτιμήσεις"
+msgid "Settings"
+msgstr "Ρυθμίσεις"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -356,12 +356,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Χωρίς game over — ήρεμος ρυθμός για εξάσκηση"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Άγγιγμα"
+msgid "LICENSES"
+msgstr "ΑΔΕΙΕΣ"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Πίσω"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "ΑΝΕΝΕΡΓΟ"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "ΕΝΕΡΓΟ"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Άγγιγμα"
 
 #: src/preferences.rs
 msgid "Fullscreen"
