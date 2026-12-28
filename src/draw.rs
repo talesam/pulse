@@ -165,6 +165,7 @@ const CACHED_LAYOUTS: usize = 16;
 pub struct Cache {
     backdrop: RefCell<Option<DrawnBackdrop>>,
     paths: RefCell<HashMap<[u64; 3], gsk::Path>>,
+    parts: RefCell<HashMap<(&'static str, u32), gsk::Path>>,
     layouts: RefCell<HashMap<(String, u64), pango::Layout>>,
 }
 
@@ -228,6 +229,30 @@ impl Cache {
             paths.clear();
         }
         paths.entry(key).or_insert_with(build).clone()
+    }
+
+    /// A part of fixed form, named within the program; the caller moves and turns it.
+    fn part(&self, name: &'static str, step: u32, build: impl FnOnce() -> gsk::Path) -> gsk::Path {
+        let mut parts = self.parts.borrow_mut();
+        parts.entry((name, step)).or_insert_with(build).clone()
+    }
+
+    /// Arc around the origin that starts at the angle `start`; each `name` keeps the
+    /// radius and sweep it was first drawn with.
+    pub fn arc(
+        &self,
+        snapshot: &gtk::Snapshot,
+        name: &'static str,
+        radius: f64,
+        (start, sweep): (f64, f64),
+        width: f64,
+        color: gdk::RGBA,
+    ) {
+        let path = self.part(name, 0, || path(&arc_points(radius, sweep), false));
+        snapshot.save();
+        snapshot.rotate(start.to_degrees() as f32);
+        stroke(snapshot, &path, width, color);
+        snapshot.restore();
     }
 
     pub fn text(
@@ -328,25 +353,14 @@ pub fn outline(snapshot: &gtk::Snapshot, points: &[Point], width: f64, color: gd
     stroke(snapshot, &path(points, true), width, color);
 }
 
-fn polygon(snapshot: &gtk::Snapshot, points: &[Point], color: gdk::RGBA) {
-    snapshot.append_fill(&path(points, true), gsk::FillRule::Winding, &color);
-}
-
-pub fn arc(
-    snapshot: &gtk::Snapshot,
-    center: Point,
-    radius: f64,
-    (start, sweep): (f64, f64),
-    width: f64,
-    color: gdk::RGBA,
-) {
-    let points: Vec<Point> = (0..=20)
+/// Points of an arc around the origin, from the angle 0.
+fn arc_points(radius: f64, sweep: f64) -> Vec<Point> {
+    (0..=20)
         .map(|i| {
-            let (sin, cos) = (start + sweep * f64::from(i) / 20.0).sin_cos();
-            center.offset(Point::new(cos, sin), radius)
+            let (sin, cos) = (sweep * f64::from(i) / 20.0).sin_cos();
+            Point::new(cos * radius, sin * radius)
         })
-        .collect();
-    polyline(snapshot, &points, width, color);
+        .collect()
 }
 
 /// Text centered on a point, `size` units tall.
@@ -387,120 +401,123 @@ fn append_centered(
     snapshot.restore();
 }
 
-/// `travel` is the unit vector the pointer moves along, `time` turns its parts.
-pub fn pointer(
-    snapshot: &gtk::Snapshot,
-    style: &str,
-    at: Point,
-    travel: Point,
-    color: gdk::RGBA,
-    time: f64,
-) {
-    let across = travel.orthogonal();
-    let white = rgb(0xffffff);
-    match style {
-        "orb" => {
-            circle(snapshot, at, 22.0, alpha(color, 0.18));
-            ring(snapshot, at, 17.0, 4.0, color);
-            circle(snapshot, at, 9.0, color);
-        }
-        "goldorb" => {
-            circle(snapshot, at, 24.0, alpha(GOLD, 0.20));
-            ring(snapshot, at, 17.0, 4.5, GOLD);
-            circle(snapshot, at, 9.0, GOLD);
-            circle(snapshot, at, 4.0, white);
-        }
-        "dyson" => {
-            circle(snapshot, at, 10.0, alpha(GOLD, 0.25));
-            circle(snapshot, at, 5.5, GOLD);
-            for panel in 0..4 {
-                let start = time * 1.1 + f64::from(panel) * TAU / 4.0;
-                arc(snapshot, at, 21.0, (start, TAU / 4.0 - 0.5), 3.5, color);
+impl Cache {
+    /// `travel` is the unit vector the pointer moves along, `time` turns its parts.
+    pub fn pointer(
+        &self,
+        snapshot: &gtk::Snapshot,
+        style: &str,
+        at: Point,
+        travel: Point,
+        color: gdk::RGBA,
+        time: f64,
+    ) {
+        let white = rgb(0xffffff);
+        let center = Point::new(0.0, 0.0);
+        snapshot.save();
+        snapshot.translate(&point(at));
+        match style {
+            "orb" => {
+                circle(snapshot, center, 22.0, alpha(color, 0.18));
+                ring(snapshot, center, 17.0, 4.0, color);
+                circle(snapshot, center, 9.0, color);
             }
-            for meridian in 0..2 {
-                let width = (time * 1.7 + 0.45 + f64::from(meridian) * PI / 2.0).sin();
-                let points: Vec<Point> = (0..25)
-                    .map(|i| {
-                        let (sin, cos) = (TAU * f64::from(i) / 24.0).sin_cos();
-                        Point::new(at.x + sin * 21.0 * width, at.y - cos * 21.0)
-                    })
-                    .collect();
-                outline(
-                    snapshot,
-                    &points,
-                    2.0,
-                    alpha(color, 0.30 + 0.40 * width.abs()),
-                );
+            "goldorb" => {
+                circle(snapshot, center, 24.0, alpha(GOLD, 0.20));
+                ring(snapshot, center, 17.0, 4.5, GOLD);
+                circle(snapshot, center, 9.0, GOLD);
+                circle(snapshot, center, 4.0, white);
+            }
+            "dyson" => {
+                circle(snapshot, center, 10.0, alpha(GOLD, 0.25));
+                circle(snapshot, center, 5.5, GOLD);
+                for panel in 0..4 {
+                    let start = time * 1.1 + f64::from(panel) * TAU / 4.0;
+                    let span = (start, TAU / 4.0 - 0.5);
+                    self.arc(snapshot, "dyson panel", 21.0, span, 3.5, color);
+                }
+                for meridian in 0..2 {
+                    let width = (time * 1.7 + 0.45 + f64::from(meridian) * PI / 2.0).sin();
+                    self.meridian(snapshot, width.abs(), color);
+                }
+            }
+            "halo" => {
+                let outer = 0.6 + time * 2.6;
+                for start in [outer, outer + PI] {
+                    let span = (start, PI * 0.85);
+                    self.arc(snapshot, "halo outside", 23.0, span, 4.5, color);
+                }
+                let span = (2.4 - time * 3.4, PI * 1.25);
+                self.arc(snapshot, "halo inside", 14.0, span, 3.0, alpha(color, 0.65));
+                circle(snapshot, center, 9.0, alpha(color, 0.18));
+                circle(snapshot, center, 5.0, white);
+            }
+            _ => {
+                // The rest points along the way: ahead is +x and across is -y.
+                snapshot.rotate(travel.y.atan2(travel.x).to_degrees() as f32);
+                self.turned_pointer(snapshot, style, color);
             }
         }
-        "blade" => {
-            let back = at.offset(travel, -16.0);
-            let corners = [
-                at.offset(travel, 30.0),
-                back.offset(across, 15.0),
-                back.offset(across, -15.0),
-            ];
-            polygon(snapshot, &corners, color);
-            circle(snapshot, at, 4.0, alpha(white, 0.8));
-        }
-        "spark" => {
-            for arm in [across, travel] {
-                line(
-                    snapshot,
-                    at.offset(arm, -24.0),
-                    at.offset(arm, 24.0),
-                    5.0,
-                    color,
-                );
+        snapshot.restore();
+    }
+
+    fn turned_pointer(&self, snapshot: &gtk::Snapshot, style: &str, color: gdk::RGBA) {
+        let white = rgb(0xffffff);
+        let center = Point::new(0.0, 0.0);
+        let polygon = |name, corners: &[(f64, f64)], color| {
+            let path = self.part(name, 0, || {
+                let corners: Vec<Point> = corners.iter().map(|(x, y)| Point::new(*x, *y)).collect();
+                path(&corners, true)
+            });
+            snapshot.append_fill(&path, gsk::FillRule::Winding, &color);
+        };
+        match style {
+            "blade" => {
+                let corners = [(30.0, 0.0), (-16.0, -15.0), (-16.0, 15.0)];
+                polygon("blade", &corners, color);
+                circle(snapshot, center, 4.0, alpha(white, 0.8));
             }
-            circle(snapshot, at, 6.0, white);
+            "spark" => {
+                let ends = |x: f64, y: f64| (Point::new(-x, -y), Point::new(x, y));
+                for (from, to) in [ends(0.0, 24.0), ends(24.0, 0.0)] {
+                    line(snapshot, from, to, 5.0, color);
+                }
+                circle(snapshot, center, 6.0, white);
+            }
+            "prism" => {
+                let half = |tip| [(0.0, tip), (13.0, 0.0), (-13.0, 0.0)];
+                polygon("prism light", &half(-28.0), color);
+                polygon("prism dark", &half(28.0), alpha(color, 0.55));
+                circle(snapshot, center, 4.0, alpha(white, 0.9));
+            }
+            "gem" => {
+                let corners = [(0.0, -24.0), (15.0, 0.0), (0.0, 24.0), (-15.0, 0.0)];
+                polygon("gem", &corners, color);
+                circle(snapshot, center, 5.0, alpha(white, 0.85));
+            }
+            _ => {
+                let (from, to) = (Point::new(0.0, -26.0), Point::new(0.0, 26.0));
+                line(snapshot, from, to, 8.0, color);
+                circle(snapshot, center, 7.0, color);
+            }
         }
-        "prism" => {
-            let (front, back) = (at.offset(travel, 13.0), at.offset(travel, -13.0));
-            polygon(snapshot, &[at.offset(across, 28.0), front, back], color);
-            polygon(
-                snapshot,
-                &[at.offset(across, -28.0), front, back],
-                alpha(color, 0.55),
-            );
-            circle(snapshot, at, 4.0, alpha(white, 0.9));
-        }
-        "gem" => {
-            let corners = [
-                at.offset(across, 24.0),
-                at.offset(travel, 15.0),
-                at.offset(across, -24.0),
-                at.offset(travel, -15.0),
-            ];
-            polygon(snapshot, &corners, color);
-            circle(snapshot, at, 5.0, alpha(white, 0.85));
-        }
-        "halo" => {
-            let outer = 0.6 + time * 2.6;
-            arc(snapshot, at, 23.0, (outer, PI * 0.85), 4.5, color);
-            arc(snapshot, at, 23.0, (outer + PI, PI * 0.85), 4.5, color);
-            let inner = 2.4 - time * 3.4;
-            arc(
-                snapshot,
-                at,
-                14.0,
-                (inner, PI * 1.25),
-                3.0,
-                alpha(color, 0.65),
-            );
-            circle(snapshot, at, 9.0, alpha(color, 0.18));
-            circle(snapshot, at, 5.0, white);
-        }
-        _ => {
-            line(
-                snapshot,
-                at.offset(across, -26.0),
-                at.offset(across, 26.0),
-                8.0,
-                color,
-            );
-            circle(snapshot, at, 7.0, color);
-        }
+    }
+
+    /// A circle of the Dyson sphere seen `width` (0..1) from the side.
+    fn meridian(&self, snapshot: &gtk::Snapshot, width: f64, color: gdk::RGBA) {
+        // Less than a unit apart, so the turn looks continuous.
+        const STEPS: f64 = 32.0;
+        let step = (width * STEPS).round();
+        let path = self.part("dyson meridian", step as u32, || {
+            let points: Vec<Point> = (0..25)
+                .map(|i| {
+                    let (sin, cos) = (TAU * f64::from(i) / 24.0).sin_cos();
+                    Point::new(sin * 21.0 * step / STEPS, -cos * 21.0)
+                })
+                .collect();
+            path(&points, true)
+        });
+        stroke(snapshot, &path, 2.0, alpha(color, 0.30 + 0.40 * width));
     }
 }
 

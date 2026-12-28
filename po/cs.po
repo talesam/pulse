@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: cs\n"
@@ -25,11 +25,11 @@ msgstr "Denní bonus, den %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Toto prostředí nedovoluje hře Pulse ztišit oznámení"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Získáno: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Orby"
 
@@ -310,8 +310,8 @@ msgid "Ranking"
 msgstr "Žebříček"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Předvolby"
+msgid "Settings"
+msgstr "Nastavení"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Bez konce hry — klidné tempo na trénink bez tlaku"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Ťuknutí"
+msgid "LICENSES"
+msgstr "LICENCE"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Zpět"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "VYPNUTO"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "ZAPNUTO"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Ťuknutí"
 
 #: src/preferences.rs
 msgid "Fullscreen"

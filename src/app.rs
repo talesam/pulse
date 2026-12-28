@@ -19,11 +19,49 @@ use crate::sound::Sound;
 use crate::text::{fill, tr};
 use crate::{customize, preferences, ranking};
 
+/// Above the user's style sheet: the backdrops are always dark, and the text of a
+/// light theme cannot be read on them.
+const STYLE_PRIORITY: u32 = gtk::STYLE_PROVIDER_PRIORITY_USER + 1;
+
+/// The palette is the dark one of libadwaita. The rules on bare widgets undo the
+/// colors that a theme gives them directly.
 const STYLE: &str = "
-.pulse-play { font-family: Rubik; font-size: 1.5rem; padding: 12px 36px; }
+window.pulse {
+    --window-bg-color: #222226; --window-fg-color: white;
+    --view-bg-color: #1d1d20; --view-fg-color: white;
+    --headerbar-bg-color: #2e2e32; --headerbar-fg-color: white;
+    --headerbar-backdrop-color: #222226;
+    --card-bg-color: rgb(255 255 255 / 8%); --card-fg-color: white;
+    --dialog-bg-color: #36363a; --dialog-fg-color: white;
+    --popover-bg-color: #36363a; --popover-fg-color: white;
+    --active-toggle-bg-color: rgb(255 255 255 / 20%); --active-toggle-fg-color: white;
+    --error-bg-color: #c01c28; --error-fg-color: white;
+    --error-color: oklab(from var(--error-bg-color) max(l, 0.85) a b);
+    --destructive-bg-color: #c01c28; --destructive-fg-color: white;
+    --destructive-color: oklab(from var(--destructive-bg-color) max(l, 0.85) a b);
+    background-color: var(--window-bg-color); color: var(--window-fg-color); }
+label, image, button, entry, text, row, headerbar { color: inherit; }
+window.pulse headerbar, window.pulse headerbar > windowhandle { background: none; }
+toast { background: #4a4a4f; color: white; }
+.accent { color: var(--accent-color); }
+.error, .destructive-action { color: var(--error-color); }
+.suggested-action { background-color: var(--accent-bg-color); color: var(--accent-fg-color); }
+.pulse-button, .pulse-entry { font-family: Rubik; font-weight: bold; text-transform: uppercase;
+    border-radius: 14px; padding: 8px 12px; background: #161b22;
+    border: 1px solid alpha(var(--accent-color), 0.55); }
+.pulse-button:hover, .pulse-button:active { background: #1f2731;
+    border-color: alpha(var(--accent-color), 0.9); }
+.pulse-button.gold { color: #ffc857; background: #1f2731; border-color: alpha(#ffc857, 0.8); }
+.pulse-button.gold:hover, .pulse-button.gold:active { background: #262f3b;
+    border-color: #ffc857; }
+.pulse-entry { text-transform: none; background: #1f2731; border-color: alpha(#ffc857, 0.7);
+    outline-color: alpha(#ffc857, 0.6); }
+.pulse-play { font-size: 2rem; }
+.pulse-settings { --window-bg-color: #0d1117; --dialog-bg-color: #0d1117; }
+.pulse-uppercase { text-transform: uppercase; }
+.pulse-menu-text { font-family: Rubik; font-weight: bold; }
 .pulse-score { font-family: Rubik; font-weight: bold; font-size: 5.5rem; line-height: 1;
     color: var(--accent-color); }
-.pulse-orbs { color: #ffc857; font-weight: bold; }
 .pulse-shield { color: #7dd3fc; font-weight: bold; }
 .pulse-result { background: #141924; border: 1px solid alpha(white, 0.09); border-radius: 28px;
     padding: 24px; box-shadow: 0 16px 48px alpha(black, 0.55);
@@ -34,7 +72,8 @@ const STYLE: &str = "
 .pulse-tile { background: alpha(white, 0.06); border-radius: 14px; padding: 10px 12px; }
 .pulse-prize { background: alpha(var(--accent-color), 0.14); }
 .pulse-handle { font-weight: bold; }
-.pulse-toasts > toast { margin-bottom: 96px; }
+.pulse-orbs { color: #ffc857; font-weight: bold; }
+.pulse-toasts > toast { margin-bottom: 152px; }
 ";
 
 pub const PLAY_STORE: &str = "https://play.google.com/store/apps/details?id=org.talesam.pulse";
@@ -66,11 +105,7 @@ impl App {
         style.load_from_string(STYLE);
         let accent_style = gtk::CssProvider::new();
         for provider in [&style, &accent_style] {
-            gtk::style_context_add_provider_for_display(
-                &display,
-                provider,
-                gtk::STYLE_PROVIDER_PRIORITY_APPLICATION,
-            );
+            gtk::style_context_add_provider_for_display(&display, provider, STYLE_PRIORITY);
         }
 
         let navigation = adw::NavigationView::new();
@@ -86,6 +121,10 @@ impl App {
             .height_request(600)
             .content(&toasts)
             .build();
+        // User style sheets ask the compositor to blur behind every `.background`
+        // window, a cost per frame that the opaque backdrop hides.
+        window.remove_css_class("background");
+        window.add_css_class("pulse");
 
         let path = glib::user_data_dir()
             .join("pulse-game")
@@ -289,7 +328,7 @@ impl App {
             return;
         }
         self.accent_style.load_from_string(&format!(
-            ":root {{ --accent-bg-color: {accent}; --accent-color: {accent}; \
+            "window.pulse {{ --accent-bg-color: {accent}; --accent-color: {accent}; \
              --accent-fg-color: {}; }}",
             if accent == draw::accent("violet") {
                 "white"

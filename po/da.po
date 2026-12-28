@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: da\n"
@@ -25,11 +25,11 @@ msgstr "Daglig bonus dag %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Dette skrivebord lader ikke Pulse slå notifikationer fra"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Du fik: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Orbs"
 
@@ -310,7 +310,7 @@ msgid "Ranking"
 msgstr "Rangliste"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
+msgid "Settings"
 msgstr "Indstillinger"
 
 #: src/menu.rs
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Intet game over — roligt tempo til afslappet træning"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Tryk"
+msgid "LICENSES"
+msgstr "LICENSER"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Tilbage"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "FRA"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "TIL"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tryk"
 
 #: src/preferences.rs
 msgid "Fullscreen"

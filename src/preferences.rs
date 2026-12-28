@@ -1,4 +1,4 @@
-//! Preferences, keyboard shortcuts and the about window.
+//! Settings, keyboard shortcuts and the about window.
 
 use std::rc::Rc;
 
@@ -9,12 +9,27 @@ use crate::app::{App, PLAY_STORE};
 use crate::progress::Progress;
 use crate::text::tr;
 
+const ROW_HEIGHT: i32 = 52;
+
 pub fn present(app: &Rc<App>) {
-    let name = adw::EntryRow::builder()
-        .title(tr("Name"))
+    let rows = gtk::Box::builder()
+        .orientation(gtk::Orientation::Vertical)
+        .spacing(10)
+        .margin_top(24)
+        .margin_bottom(24)
+        .margin_start(24)
+        .margin_end(24)
+        .build();
+
+    let name = gtk::Entry::builder()
+        .placeholder_text(tr("Name"))
         .text(&app.progress().player_name)
         .max_length(20)
+        .xalign(0.5)
+        .height_request(ROW_HEIGHT)
+        .css_classes(["pulse-entry"])
         .build();
+    name.update_property(&[gtk::accessible::Property::Label(&tr("Name"))]);
     name.connect_changed({
         let app = app.clone();
         move |name| {
@@ -22,68 +37,113 @@ pub fn present(app: &Rc<App>) {
             app.update(|progress| progress.player_name = name);
         }
     });
-    let player = adw::PreferencesGroup::builder()
-        .description(tr("Optional — shown on your share card"))
-        .build();
-    player.add(&name);
+    rows.append(&name);
+    rows.append(&description(
+        &name,
+        &tr("Optional — shown on your share card"),
+    ));
 
-    let game = adw::PreferencesGroup::new();
-    let sound = switch(
-        app,
-        tr("Sound"),
-        None,
-        app.progress().sound,
-        |progress, on| {
-            progress.sound = on;
-        },
-    );
-    let focus = switch(
-        app,
-        tr("Focus Mode"),
-        Some(tr("Silences notifications while you play")),
-        app.progress().focus,
-        |progress, on| progress.focus = on,
-    );
-    let serene = switch(
-        app,
-        tr("Serene Mode"),
-        Some(tr("No game over — relaxed rhythm for calm practice")),
-        app.progress().serene,
-        |progress, on| progress.serene = on,
-    );
-    for row in [&sound, &focus, &serene] {
-        game.add(row);
-    }
+    let sound = toggle(app, tr("Sound"), app.progress().sound, |progress| {
+        &mut progress.sound
+    });
+    rows.append(&sound);
+    let focus = toggle(app, tr("Focus Mode"), app.progress().focus, |progress| {
+        &mut progress.focus
+    });
+    rows.append(&focus);
+    rows.append(&description(
+        &focus,
+        &tr("Silences notifications while you play"),
+    ));
+    let serene = toggle(app, tr("Serene Mode"), app.progress().serene, |progress| {
+        &mut progress.serene
+    });
+    rows.append(&serene);
+    rows.append(&description(
+        &serene,
+        &tr("No game over — relaxed rhythm for calm practice"),
+    ));
 
-    let page = adw::PreferencesPage::new();
-    page.add(&game);
-    page.add(&player);
-    let dialog = adw::PreferencesDialog::builder()
-        .title(tr("Preferences"))
-        .content_width(480)
-        .content_height(480)
+    let licenses = gtk::Button::with_label(&tr("LICENSES"));
+    dress(&licenses);
+    licenses.connect_clicked({
+        let app = app.clone();
+        move |_| present_about(&app)
+    });
+    rows.append(&licenses);
+    let back = gtk::Button::with_label(&tr("Back"));
+    dress(&back);
+    rows.append(&back);
+
+    let scrolled = gtk::ScrolledWindow::builder()
+        .hscrollbar_policy(gtk::PolicyType::Never)
+        .propagate_natural_height(true)
+        .child(&rows)
         .build();
-    dialog.add(&page);
+    let dialog = adw::Dialog::builder()
+        .title(tr("Settings"))
+        .content_width(440)
+        .child(&scrolled)
+        .focus_widget(&sound)
+        .css_classes(["pulse-settings"])
+        .build();
+    back.connect_clicked({
+        let dialog = dialog.downgrade();
+        move |_| {
+            if let Some(dialog) = dialog.upgrade() {
+                dialog.close();
+            }
+        }
+    });
     dialog.present(Some(&app.window));
 }
 
-fn switch(
+fn dress(button: &gtk::Button) {
+    button.set_height_request(ROW_HEIGHT);
+    button.add_css_class("pulse-button");
+    // Large text in a narrow window takes a second line.
+    if let Some(label) = button.child().and_downcast::<gtk::Label>() {
+        label.set_wrap(true);
+        label.set_justify(gtk::Justification::Center);
+    }
+}
+
+fn description(control: &impl IsA<gtk::Accessible>, text: &str) -> gtk::Label {
+    let description = gtk::Label::builder()
+        .label(text)
+        .wrap(true)
+        .justify(gtk::Justification::Center)
+        .css_classes(["pulse-menu-text", "dimmed", "caption"])
+        .build();
+    control.update_relation(&[gtk::accessible::Relation::DescribedBy(&[
+        description.upcast_ref()
+    ])]);
+    description
+}
+
+/// A button that says whether the setting is on, and turns it over.
+fn toggle(
     app: &Rc<App>,
     title: String,
-    subtitle: Option<String>,
-    active: bool,
-    apply: fn(&mut Progress, bool),
-) -> adw::SwitchRow {
-    let row = adw::SwitchRow::builder()
-        .title(title)
-        .subtitle(subtitle.unwrap_or_default())
-        .active(active)
+    on: bool,
+    setting: fn(&mut Progress) -> &mut bool,
+) -> gtk::ToggleButton {
+    let text = move |on: bool| {
+        let state = if on { tr("ON") } else { tr("OFF") };
+        format!("{title}  —  {state}")
+    };
+    let button = gtk::ToggleButton::builder()
+        .label(text(on))
+        .active(on)
         .build();
-    row.connect_active_notify({
-        let app = app.clone();
-        move |row| app.update(|progress| apply(progress, row.is_active()))
+    dress(button.upcast_ref());
+    let app = app.clone();
+    button.connect_toggled(move |button| {
+        let on = button.is_active();
+        app.update(|progress| *setting(progress) = on);
+        button.set_label(&text(on));
     });
-    row
+    button
 }
 
 pub fn present_shortcuts(app: &App) {
@@ -92,7 +152,7 @@ pub fn present_shortcuts(app: &App) {
         (tr("Tap"), "space t"),
         (tr("Back"), "Escape"),
         (tr("Fullscreen"), "F11"),
-        (tr("Preferences"), "<Control>comma"),
+        (tr("Settings"), "<Control>comma"),
         (tr("Quit"), "<Control>q"),
     ] {
         section.add(adw::ShortcutsItem::new(&title, keys));

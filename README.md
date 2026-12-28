@@ -60,7 +60,7 @@ You do not need a mouse. Tap in any of these ways:
 | Mouse click or touch | Tap, anywhere on the field |
 | <kbd>Esc</kbd> | Back |
 | <kbd>F11</kbd> | Fullscreen |
-| <kbd>Ctrl</kbd> + <kbd>,</kbd> | Preferences |
+| <kbd>Ctrl</kbd> + <kbd>,</kbd> | Settings |
 | <kbd>Ctrl</kbd> + <kbd>Q</kbd> | Quit |
 
 ## 📦 Installation

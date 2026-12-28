@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: it\n"
@@ -25,11 +25,11 @@ msgstr "Bonus giornaliero giorno %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Questo desktop non permette a Pulse di silenziare le notifiche"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Hai ottenuto: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Sfere"
 
@@ -310,8 +310,8 @@ msgid "Ranking"
 msgstr "Classifica"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Preferenze"
+msgid "Settings"
+msgstr "Impostazioni"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Niente game over — ritmo calmo per allenarsi senza pressione"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Tocca"
+msgid "LICENSES"
+msgstr "LICENZE"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Indietro"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "SPENTO"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "ACCESO"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tocca"
 
 #: src/preferences.rs
 msgid "Fullscreen"

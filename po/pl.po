@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: pl\n"
@@ -26,11 +26,11 @@ msgstr "Bonus dzienny, dzień %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "To środowisko nie pozwala Pulse wyciszać powiadomień"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Zdobyto: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Orby"
 
@@ -311,8 +311,8 @@ msgid "Ranking"
 msgstr "Ranking"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Preferencje"
+msgid "Settings"
+msgstr "Ustawienia"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -355,12 +355,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Bez końca gry — spokojne tempo do treningu bez presji"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Stuknięcie"
+msgid "LICENSES"
+msgstr "LICENCJE"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Wróć"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "WYŁ."
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "WŁ."
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Stuknięcie"
 
 #: src/preferences.rs
 msgid "Fullscreen"

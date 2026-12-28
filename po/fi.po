@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: fi\n"
@@ -25,11 +25,11 @@ msgstr "Päiväbonus, päivä %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Tämä työpöytä ei anna Pulsen hiljentää ilmoituksia"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Sait: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Orbit"
 
@@ -310,7 +310,7 @@ msgid "Ranking"
 msgstr "Tuloslista"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
+msgid "Settings"
 msgstr "Asetukset"
 
 #: src/menu.rs
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Ei peli ohi -tilaa — rauhallinen tahti harjoitteluun"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Napautus"
+msgid "LICENSES"
+msgstr "LISENSSIT"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Takaisin"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "POIS"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "PÄÄLLÄ"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Napautus"
 
 #: src/preferences.rs
 msgid "Fullscreen"

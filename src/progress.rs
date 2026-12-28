@@ -268,12 +268,12 @@ impl Progress {
         RunResult { new_best, capsule }
     }
 
-    /// The ranking handle, unique everywhere, wins over the local name.
-    pub fn display_name(&self) -> String {
-        if self.rank_handle.is_empty() {
-            self.player_name.clone()
-        } else {
+    /// The name on the share card: the one the player wrote, else the ranking handle.
+    pub fn card_name(&self) -> String {
+        if self.player_name.is_empty() && !self.rank_handle.is_empty() {
             format!("@{}", self.rank_handle)
+        } else {
+            self.player_name.clone()
         }
     }
 }
@@ -454,5 +454,15 @@ mod tests {
         }
         assert_eq!(suggest_handle(" Ana Maria "), "ana_maria");
         assert_eq!(suggest_handle("Zé"), "");
+    }
+
+    #[test]
+    fn the_written_name_goes_on_the_card_before_the_handle() {
+        let mut progress = Progress::default();
+        assert_eq!(progress.card_name(), "");
+        progress.rank_handle = "ana_1".into();
+        assert_eq!(progress.card_name(), "@ana_1");
+        progress.player_name = "Ana".into();
+        assert_eq!(progress.card_name(), "Ana");
     }
 }

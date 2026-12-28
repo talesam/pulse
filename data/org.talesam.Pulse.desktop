@@ -32,7 +32,9 @@ Comment[ja]=ワンタップ。完璧なタイミング。
 Comment[ko]=한 번의 탭. 완벽한 타이밍.
 Comment[zh_CN]=一次点击。完美时机。
 Comment[zh_TW]=一次點擊。完美時機。
-Exec=pulse-game
+# GTK's Vulkan renderer allocates video memory during a run, which drops frames
+# on a computer short of memory.
+Exec=env GSK_RENDERER=gl pulse-game
 Icon=org.talesam.Pulse
 Terminal=false
 Categories=Game;ArcadeGame;

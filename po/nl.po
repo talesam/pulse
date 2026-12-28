@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pulse-game\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 13:08-0300\n"
+"POT-Creation-Date: 2026-12-28 11:20-0300\n"
 "PO-Revision-Date: 2026-12-22 12:00-0300\n"
 "Last-Translator: Tales A. Mendonça\n"
 "Language-Team: nl\n"
@@ -25,11 +25,11 @@ msgstr "Dagbonus dag %d: +%d ◇"
 msgid "This desktop does not let Pulse silence notifications"
 msgstr "Op dit bureaublad kan Pulse geen meldingen dempen"
 
-#: src/app.rs src/game.rs
+#: src/app.rs
 msgid "You got: %s!"
 msgstr "Je kreeg: %s!"
 
-#: src/app.rs
+#: src/app.rs src/menu.rs
 msgid "Orbs"
 msgstr "Orbs"
 
@@ -310,8 +310,8 @@ msgid "Ranking"
 msgstr "Ranglijst"
 
 #: src/menu.rs src/preferences.rs
-msgid "Preferences"
-msgstr "Voorkeuren"
+msgid "Settings"
+msgstr "Instellingen"
 
 #: src/menu.rs
 msgid "Keyboard Shortcuts"
@@ -354,12 +354,24 @@ msgid "No game over — relaxed rhythm for calm practice"
 msgstr "Geen game-over — rustig tempo om ontspannen te oefenen"
 
 #: src/preferences.rs
-msgid "Tap"
-msgstr "Tikken"
+msgid "LICENSES"
+msgstr "LICENTIES"
 
 #: src/preferences.rs
 msgid "Back"
 msgstr "Terug"
+
+#: src/preferences.rs
+msgid "OFF"
+msgstr "UIT"
+
+#: src/preferences.rs
+msgid "ON"
+msgstr "AAN"
+
+#: src/preferences.rs
+msgid "Tap"
+msgstr "Tikken"
 
 #: src/preferences.rs
 msgid "Fullscreen"
