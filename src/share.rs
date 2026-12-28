@@ -37,7 +37,7 @@ impl Card {
             phase: engine.phase,
             sides: SIDES[engine.shape_index],
             best: progress.best,
-            name: progress.display_name(),
+            name: progress.card_name(),
             accent: app.accent(),
             pointer: progress.equipped(Kind::Pointer).into(),
             trail: progress.equipped(Kind::Trail).into(),
