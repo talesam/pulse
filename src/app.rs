@@ -19,12 +19,37 @@ use crate::sound::Sound;
 use crate::text::{fill, tr};
 use crate::{customize, preferences, ranking};
 
+/// Above the user's style sheet: the backdrops are always dark, and the text of a
+/// light theme cannot be read on them.
+const STYLE_PRIORITY: u32 = gtk::STYLE_PROVIDER_PRIORITY_USER + 1;
+
+/// The palette is the dark one of libadwaita. The rules on bare widgets undo the
+/// colors that a theme gives them directly.
 const STYLE: &str = "
-window.pulse { background-color: var(--window-bg-color); color: var(--window-fg-color); }
+window.pulse {
+    --window-bg-color: #222226; --window-fg-color: white;
+    --view-bg-color: #1d1d20; --view-fg-color: white;
+    --headerbar-bg-color: #2e2e32; --headerbar-fg-color: white;
+    --headerbar-backdrop-color: #222226;
+    --card-bg-color: rgb(255 255 255 / 8%); --card-fg-color: white;
+    --dialog-bg-color: #36363a; --dialog-fg-color: white;
+    --popover-bg-color: #36363a; --popover-fg-color: white;
+    --active-toggle-bg-color: rgb(255 255 255 / 20%); --active-toggle-fg-color: white;
+    --error-bg-color: #c01c28; --error-fg-color: white;
+    --error-color: oklab(from var(--error-bg-color) max(l, 0.85) a b);
+    --destructive-bg-color: #c01c28; --destructive-fg-color: white;
+    --destructive-color: oklab(from var(--destructive-bg-color) max(l, 0.85) a b);
+    background-color: var(--window-bg-color); color: var(--window-fg-color); }
+label, image, button, entry, text, row, headerbar { color: inherit; }
+headerbar, headerbar > windowhandle { background: none; }
+toast { background: #4a4a4f; color: white; }
+.accent { color: var(--accent-color); }
+.error, .destructive { color: var(--error-color); }
+.suggested-action { background: var(--accent-bg-color); color: var(--accent-fg-color); }
+.destructive-action { background: var(--destructive-bg-color); color: white; }
 .pulse-play { font-family: Rubik; font-size: 1.5rem; padding: 12px 36px; }
 .pulse-score { font-family: Rubik; font-weight: bold; font-size: 5.5rem; line-height: 1;
     color: var(--accent-color); }
-.pulse-orbs { color: #ffc857; font-weight: bold; }
 .pulse-shield { color: #7dd3fc; font-weight: bold; }
 .pulse-result { background: #141924; border: 1px solid alpha(white, 0.09); border-radius: 28px;
     padding: 24px; box-shadow: 0 16px 48px alpha(black, 0.55);
@@ -35,6 +60,7 @@ window.pulse { background-color: var(--window-bg-color); color: var(--window-fg-
 .pulse-tile { background: alpha(white, 0.06); border-radius: 14px; padding: 10px 12px; }
 .pulse-prize { background: alpha(var(--accent-color), 0.14); }
 .pulse-handle { font-weight: bold; }
+.pulse-orbs { color: #ffc857; font-weight: bold; }
 .pulse-toasts > toast { margin-bottom: 96px; }
 ";
 
@@ -67,11 +93,7 @@ impl App {
         style.load_from_string(STYLE);
         let accent_style = gtk::CssProvider::new();
         for provider in [&style, &accent_style] {
-            gtk::style_context_add_provider_for_display(
-                &display,
-                provider,
-                gtk::STYLE_PROVIDER_PRIORITY_APPLICATION,
-            );
+            gtk::style_context_add_provider_for_display(&display, provider, STYLE_PRIORITY);
         }
 
         let navigation = adw::NavigationView::new();
@@ -294,7 +316,7 @@ impl App {
             return;
         }
         self.accent_style.load_from_string(&format!(
-            ":root {{ --accent-bg-color: {accent}; --accent-color: {accent}; \
+            "window.pulse {{ --accent-bg-color: {accent}; --accent-color: {accent}; \
              --accent-fg-color: {}; }}",
             if accent == draw::accent("violet") {
                 "white"
